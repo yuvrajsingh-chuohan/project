@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart - ShopSphere</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="body-alt">
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Shop<span>Sphere</span></a>
+      <nav class="nav nav-cart">
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#bestsellers">Bestsellers</a>
+        <a href="index.html#collections">Collections</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="themeToggleCart" aria-label="Toggle theme">
+          <span class="icon-moon"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container cart-layout">
+      <section class="cart-items">
+        <div class="section-header">
+          <h1>Your cart</h1>
+          <p>Review your items before checking out. This is a front-end only demo.</p>
+        </div>
+        <div id="cartItemsContainer" class="cart-items-container">
+          <!-- Cart items rendered by JS -->
+        </div>
+      </section>
+
+      <aside class="cart-summary">
+        <h2>Order summary</h2>
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="summarySubtotal">$0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span id="summaryShipping">Free</span>
+        </div>
+        <div class="summary-row">
+          <span>Tax (8%)</span>
+          <span id="summaryTax">$0.00</span>
+        </div>
+        <div class="summary-row summary-row-total">
+          <span>Total</span>
+          <span id="summaryTotal">$0.00</span>
+        </div>
+        <button class="btn primary btn-full" id="checkoutButton">Checkout (Demo)</button>
+        <p class="summary-note">No real payment is processed. Use this page to practice layouts and cart logic.</p>
+        <a href="index.html" class="link-back">← Continue shopping</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-bottom">© <span id="yearCart"></span> ShopSphere Demo. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

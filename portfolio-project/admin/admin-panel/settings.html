@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Settings · NovaBoard Admin</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page">
+    <div class="sidebar-backdrop" data-sidebar-backdrop></div>
+
+    <aside class="sidebar sidebar--mobile sidebar--mobile-hidden" data-sidebar>
+      <div class="sidebar__brand">
+        <div class="sidebar__logo">
+          <span>Ｎ</span>
+        </div>
+        <div class="sidebar__title">
+          <span class="sidebar__title-main">NovaBoard</span>
+          <span class="sidebar__title-sub">Admin Console</span>
+        </div>
+      </div>
+
+      <nav class="sidebar__nav" aria-label="Main navigation">
+        <p class="sidebar__section-label">Overview</p>
+        <a href="dashboard.html" class="sidebar__link">
+          <i class="fa-solid fa-gauge-high"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="projects.html" class="sidebar__link">
+          <i class="fa-solid fa-folder-tree"></i>
+          <span>Projects</span>
+        </a>
+        <a href="users.html" class="sidebar__link">
+          <i class="fa-solid fa-users"></i>
+          <span>Users</span>
+        </a>
+        <a href="messages.html" class="sidebar__link">
+          <i class="fa-solid fa-envelope-open-text"></i>
+          <span>Messages</span>
+        </a>
+        <a href="settings.html" class="sidebar__link sidebar__link--active">
+          <i class="fa-solid fa-sliders"></i>
+          <span>Settings</span>
+        </a>
+
+        <p class="sidebar__section-label">System</p>
+        <a href="#" class="sidebar__link">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Analytics</span>
+        </a>
+        <a href="#" class="sidebar__link" data-logout>
+          <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          <span>Logout</span>
+        </a>
+      </nav>
+
+      <div class="sidebar__footer">
+        <div class="sidebar__user">
+          <div class="avatar">
+            <span>A</span>
+          </div>
+          <div class="sidebar__user-info">
+            <span class="sidebar__user-name">Alex Admin</span>
+            <span class="sidebar__user-role">Super Admin</span>
+          </div>
+        </div>
+        <button class="btn-icon" data-logout title="Logout">
+          <i class="fa-solid fa-power-off"></i>
+        </button>
+      </div>
+    </aside>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Main navigation">
+        <div class="sidebar__brand">
+          <div class="sidebar__logo">
+            <span>Ｎ</span>
+          </div>
+          <div class="sidebar__title">
+            <span class="sidebar__title-main">NovaBoard</span>
+            <span class="sidebar__title-sub">Admin Console</span>
+          </div>
+        </div>
+
+        <nav class="sidebar__nav">
+          <p class="sidebar__section-label">Overview</p>
+          <a href="dashboard.html" class="sidebar__link">
+            <i class="fa-solid fa-gauge-high"></i>
+            <span>Dashboard</span>
+          </a>
+          <a href="projects.html" class="sidebar__link">
+            <i class="fa-solid fa-folder-tree"></i>
+            <span>Projects</span>
+          </a>
+          <a href="users.html" class="sidebar__link">
+            <i class="fa-solid fa-users"></i>
+            <span>Users</span>
+          </a>
+          <a href="messages.html" class="sidebar__link">
+            <i class="fa-solid fa-envelope-open-text"></i>
+            <span>Messages</span>
+          </a>
+          <a href="settings.html" class="sidebar__link sidebar__link--active">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Settings</span>
+          </a>
+
+          <p class="sidebar__section-label">System</p>
+          <a href="#" class="sidebar__link">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Analytics</span>
+          </a>
+          <a href="#" class="sidebar__link" data-logout>
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            <span>Logout</span>
+          </a>
+        </nav>
+
+        <div class="sidebar__footer">
+          <div class="sidebar__user">
+            <div class="avatar">
+              <span>A</span>
+            </div>
+            <div class="sidebar__user-info">
+              <span class="sidebar__user-name">Alex Admin</span>
+              <span class="sidebar__user-role">Super Admin</span>
+            </div>
+          </div>
+          <button class="btn-icon" data-logout title="Logout">
+            <i class="fa-solid fa-power-off"></i>
+          </button>
+        </div>
+      </aside>
+
+      <main class="layout__main">
+        <header class="topbar">
+          <div class="topbar__left">
+            <button class="menu-toggle" data-toggle-sidebar aria-label="Toggle navigation">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+            <div>
+              <div class="pill-label">
+                <span class="status-dot status-dot--active"></span>
+                Workspace settings
+              </div>
+              <div class="topbar__page-title">Settings</div>
+              <div class="topbar__page-subtitle">
+                Update admin profile, password and social links.
+              </div>
+            </div>
+          </div>
+
+          <div class="topbar__actions">
+            <button class="btn btn-ghost">
+              <i class="fa-regular fa-circle-question"></i>
+              <span>Help</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="content" aria-label="Settings content">
+          <header class="page-header">
+            <div class="page-header__title-block">
+              <h1 class="page-header__title">Admin settings</h1>
+              <p class="page-header__subtitle">
+                Change admin name, password, profile image and social links.
+              </p>
+            </div>
+            <div class="page-header__actions">
+              <span class="badge-pill">
+                <i class="fa-regular fa-circle-check"></i>
+                Changes saved locally only
+              </span>
+            </div>
+          </header>
+
+          <section class="settings-grid">
+            <article class="settings-card">
+              <h2 class="settings-card__title">Profile</h2>
+              <p class="settings-card__subtitle">
+                Update your display information used across the admin panel.
+              </p>
+
+              <div class="settings-avatar">
+                <div class="avatar">
+                  <span>A</span>
+                </div>
+                <div class="settings-avatar__meta">
+                  <div class="settings-avatar__name">Alex Admin</div>
+                  <div class="settings-avatar__role">Super Admin</div>
+                  <button class="btn btn-ghost" style="margin-top: 0.4rem">
+                    <i class="fa-solid fa-arrow-rotate-right"></i>
+                    <span>Reset avatar</span>
+                  </button>
+                </div>
+              </div>
+
+              <form style="margin-top: 1.6rem">
+                <div class="form-group">
+                  <label class="form-label" for="admin-name">Admin name</label>
+                  <input
+                    id="admin-name"
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter your display name"
+                    value="Alex Admin"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="admin-email">Email</label>
+                  <input
+                    id="admin-email"
+                    type="email"
+                    class="form-control"
+                    placeholder="admin@example.com"
+                    value="admin@example.com"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="admin-avatar">Upload profile image</label>
+                  <input id="admin-avatar" type="file" class="form-control" />
+                  <span class="kpi-text-sm">UI only · image upload not persisted</span>
+                </div>
+
+                <button type="button" class="btn btn-primary">
+                  <i class="fa-solid fa-floppy-disk"></i>
+                  <span>Save profile</span>
+                </button>
+              </form>
+            </article>
+
+            <div class="grid grid--two-equal">
+              <article class="settings-card">
+                <h2 class="settings-card__title">Change password</h2>
+                <p class="settings-card__subtitle">
+                  Secure your account with a strong, unique password.
+                </p>
+
+                <form>
+                  <div class="form-group">
+                    <label class="form-label" for="current-password">Current password</label>
+                    <input
+                      id="current-password"
+                      type="password"
+                      class="form-control"
+                      placeholder="••••••••"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="new-password">New password</label>
+                    <input
+                      id="new-password"
+                      type="password"
+                      class="form-control"
+                      placeholder="At least 8 characters"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="confirm-password">Confirm new password</label>
+                    <input
+                      id="confirm-password"
+                      type="password"
+                      class="form-control"
+                      placeholder="Repeat new password"
+                    />
+                  </div>
+
+                  <button type="button" class="btn btn-primary">
+                    <i class="fa-solid fa-lock"></i>
+                    <span>Update password</span>
+                  </button>
+                </form>
+              </article>
+
+              <article class="settings-card">
+                <h2 class="settings-card__title">Social links</h2>
+                <p class="settings-card__subtitle">
+                  Add public links to your profiles shown in the admin UI.
+                </p>
+
+                <form>
+                  <div class="form-group">
+                    <label class="form-label" for="social-twitter">
+                      <i class="fa-brands fa-x-twitter"></i>
+                      Twitter / X
+                    </label>
+                    <input
+                      id="social-twitter"
+                      type="url"
+                      class="form-control"
+                      placeholder="https://twitter.com/username"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="social-linkedin">
+                      <i class="fa-brands fa-linkedin"></i>
+                      LinkedIn
+                    </label>
+                    <input
+                      id="social-linkedin"
+                      type="url"
+                      class="form-control"
+                      placeholder="https://linkedin.com/in/username"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="social-github">
+                      <i class="fa-brands fa-github"></i>
+                      GitHub
+                    </label>
+                    <input
+                      id="social-github"
+                      type="url"
+                      class="form-control"
+                      placeholder="https://github.com/username"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="social-website">
+                      <i class="fa-solid fa-globe"></i>
+                      Website
+                    </label>
+                    <input
+                      id="social-website"
+                      type="url"
+                      class="form-control"
+                      placeholder="https://your-site.com"
+                    />
+                  </div>
+
+                  <button type="button" class="btn btn-primary">
+                    <i class="fa-solid fa-share-nodes"></i>
+                    <span>Save links</span>
+                  </button>
+                </form>
+              </article>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+

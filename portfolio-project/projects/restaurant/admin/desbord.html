@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard • Restaurant Admin</title>
+    <link rel="stylesheet" href="stayl.css" />
+  </head>
+  <body data-page="dashboard">
+    <div id="sidebarOverlay" class="modal-backdrop" style="background:rgba(0,0,0,.35)"></div>
+    <div class="container">
+      <aside id="sidebar" class="sidebar" aria-label="Sidebar Navigation">
+        <div class="brand">
+          <div class="brand-left">
+            <div class="logo" aria-hidden="true"></div>
+            <div class="brand-title">
+              <strong>Restaurant Admin</strong>
+              <span>Manage your store</span>
+            </div>
+          </div>
+          <button id="sidebarClose" class="btn small ghost mobile-toggle" aria-label="Close sidebar">Close</button>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="desbord.html" data-nav="dashboard"><span class="dot"></span>Dashboard</a>
+          <a href="orders.html" data-nav="orders"><span class="dot"></span>Orders</a>
+          <a href="menu.html" data-nav="menu"><span class="dot"></span>Menu</a>
+          <a href="costemar.html" data-nav="customers"><span class="dot"></span>Customers</a>
+          <a href="riport.html" data-nav="reports"><span class="dot"></span>Reports</a>
+          <a href="sting.html" data-nav="settings"><span class="dot"></span>Settings</a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <span class="pill">Signed in as <strong id="sessionUser">admin</strong></span>
+          <button id="logoutBtn" class="btn small danger">Logout</button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button id="sidebarOpen" class="btn small mobile-toggle" aria-label="Open sidebar">Menu</button>
+            <div>
+              <h1>Dashboard</h1>
+              <div class="subtitle">Overview of your restaurant performance.</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end">
+            <button id="quickAddOrder" class="btn primary">Add Order</button>
+            <button id="quickAddMenu" class="btn">Add Menu Item</button>
+          </div>
+        </header>
+
+        <section class="content">
+          <div class="grid cards">
+            <div class="card">
+              <div class="label">Total Orders</div>
+              <div id="kpiOrders" class="value">—</div>
+              <div class="hint">All time (demo data)</div>
+            </div>
+            <div class="card">
+              <div class="label">Total Customers</div>
+              <div id="kpiCustomers" class="value">—</div>
+              <div class="hint">Stored in browser</div>
+            </div>
+            <div class="card">
+              <div class="label">Total Menu Items</div>
+              <div id="kpiMenu" class="value">—</div>
+              <div class="hint">Available dishes</div>
+            </div>
+            <div class="card">
+              <div class="label">Revenue</div>
+              <div id="kpiRevenue" class="value">—</div>
+              <div class="hint">Excludes cancelled orders</div>
+            </div>
+          </div>
+
+          <div class="section">
+            <div class="section-title">
+              <h2>Quick Actions</h2>
+              <span class="pill">Frontend-only demo</span>
+            </div>
+            <div class="toolbar">
+              <div class="toolbar-left">
+                <a class="btn" href="orders.html#new">Create a new order</a>
+                <a class="btn" href="menu.html">Add a menu item</a>
+                <a class="btn" href="riport.html">View reports</a>
+              </div>
+              <div class="toolbar-right">
+                <a class="btn" href="sting.html">Update admin profile</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="admin.js"></script>
+  </body>
+</html>

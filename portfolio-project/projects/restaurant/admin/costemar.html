@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customers • Restaurant Admin</title>
+    <link rel="stylesheet" href="stayl.css" />
+  </head>
+  <body data-page="customers">
+    <div id="sidebarOverlay" class="modal-backdrop" style="background:rgba(0,0,0,.35)"></div>
+    <div class="container">
+      <aside id="sidebar" class="sidebar" aria-label="Sidebar Navigation">
+        <div class="brand">
+          <div class="brand-left">
+            <div class="logo" aria-hidden="true"></div>
+            <div class="brand-title">
+              <strong>Restaurant Admin</strong>
+              <span>Manage your store</span>
+            </div>
+          </div>
+          <button id="sidebarClose" class="btn small ghost mobile-toggle" aria-label="Close sidebar">Close</button>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="desbord.html" data-nav="dashboard"><span class="dot"></span>Dashboard</a>
+          <a href="orders.html" data-nav="orders"><span class="dot"></span>Orders</a>
+          <a href="menu.html" data-nav="menu"><span class="dot"></span>Menu</a>
+          <a href="costemar.html" data-nav="customers"><span class="dot"></span>Customers</a>
+          <a href="riport.html" data-nav="reports"><span class="dot"></span>Reports</a>
+          <a href="sting.html" data-nav="settings"><span class="dot"></span>Settings</a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <span class="pill">Signed in as <strong id="sessionUser">admin</strong></span>
+          <button id="logoutBtn" class="btn small danger">Logout</button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button id="sidebarOpen" class="btn small mobile-toggle" aria-label="Open sidebar">Menu</button>
+            <div>
+              <h1>Customers</h1>
+              <div class="subtitle">Browse customer contact info. Search and filter.</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end">
+            <a class="btn" href="orders.html#new">Add Order</a>
+          </div>
+        </header>
+
+        <section class="content">
+          <div class="section">
+            <div class="section-title">
+              <h2>Customer List</h2>
+              <span class="pill">Demo dataset</span>
+            </div>
+
+            <div class="toolbar" style="margin-bottom:12px">
+              <div class="toolbar-left">
+                <div class="field" style="min-width:320px">
+                  <label for="customerSearch">Search</label>
+                  <input id="customerSearch" class="input" placeholder="Name, email, phone..." />
+                </div>
+                <div class="field" style="min-width:220px">
+                  <label for="customerFilter">Filter</label>
+                  <select id="customerFilter" class="select">
+                    <option value="all">All customers</option>
+                    <option value="hasEmail">Has email</option>
+                    <option value="hasPhone">Has phone</option>
+                  </select>
+                </div>
+              </div>
+              <div class="toolbar-right">
+                <a class="btn" href="menu.html">View menu</a>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table aria-label="Customers table" style="min-width:720px">
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                  </tr>
+                </thead>
+                <tbody id="customersTbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

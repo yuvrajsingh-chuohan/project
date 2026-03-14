@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gym Admin · Settings</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container" data-layout="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="10" width="18" height="4" rx="2" fill="white" />
+            <rect x="6" y="5" width="3" height="14" rx="1.5" fill="white" />
+            <rect x="15" y="5" width="3" height="14" rx="1.5" fill="white" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="title">PulseFit Admin</div>
+          <div class="sub">Gym control panel</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="dashboard.html" data-page="dashboard.html">
+          <span class="icon">📊</span><span class="label">Dashboard</span>
+        </a>
+        <a href="members.html" data-page="members.html">
+          <span class="icon">👥</span><span class="label">Members</span>
+        </a>
+        <a href="trainers.html" data-page="trainers.html">
+          <span class="icon">🏋️</span><span class="label">Trainers</span>
+        </a>
+        <a href="plans.html" data-page="plans.html">
+          <span class="icon">📝</span><span class="label">Plans</span>
+        </a>
+        <a href="messages.html" data-page="messages.html">
+          <span class="icon">💬</span><span class="label">Messages</span>
+        </a>
+        <a href="payments.html" data-page="payments.html">
+          <span class="icon">💳</span><span class="label">Payments</span>
+        </a>
+        <a href="settings.html" data-page="settings.html">
+          <span class="icon">⚙️</span><span class="label">Settings</span>
+        </a>
+        <div class="spacer"></div>
+        <div class="logout">
+          <a href="#" data-action="logout">
+            <span class="icon">⏏</span><span class="label">Logout</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="btn-icon" type="button" data-action="toggle-sidebar" aria-label="Toggle navigation">☰</button>
+        <div class="search">
+          <span class="muted">⌕</span>
+          <input type="search" placeholder="Search settings (mock)" data-global-search />
+        </div>
+        <div class="topbar-right">
+          <div class="pill">
+            <span>🔔</span>
+            <span data-bind="notif-count">0</span>
+          </div>
+          <div class="pill">
+            <span class="avatar"></span>
+            <span>
+              <strong data-bind="profile-name">Admin</strong><br />
+              <span class="muted" style="font-size:.8rem" data-bind="profile-role">Owner</span>
+            </span>
+          </div>
+        </div>
+      </header>
+      <div class="content">
+        <div class="page-head">
+          <div>
+            <h1>Settings</h1>
+            <div class="meta">Update your profile details and change the demo password.</div>
+          </div>
+        </div>
+
+        <section class="two-col">
+          <article class="card">
+            <div class="card-body">
+              <div class="card-title">Profile</div>
+              <div class="card-sub">This information is used across the panel header and activity logs.</div>
+              <form id="profileForm" style="margin-top:14px;display:grid;gap:12px">
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="profileName">Full name</label>
+                    <input id="profileName" class="input" type="text" required />
+                  </div>
+                  <div class="field">
+                    <label for="profileEmail">Email</label>
+                    <input id="profileEmail" class="input" type="email" required />
+                  </div>
+                  <div class="field">
+                    <label for="profilePhone">Phone</label>
+                    <input id="profilePhone" class="input" type="text" />
+                  </div>
+                  <div class="field">
+                    <label for="profileRole">Role</label>
+                    <input id="profileRole" class="input" type="text" placeholder="Owner / Manager / Admin" />
+                  </div>
+                </div>
+                <div class="row" style="justify-content:flex-end;margin-top:6px">
+                  <button class="btn btn-primary" type="submit">Save profile</button>
+                </div>
+                <div id="settingsSaved" class="muted" style="font-size:.88rem"></div>
+              </form>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <div class="card-title">Change password (mock)</div>
+              <div class="card-sub">This does not talk to a server, but shows a realistic UI flow.</div>
+              <form id="passwordForm" style="margin-top:14px;display:grid;gap:12px">
+                <div class="field">
+                  <label for="currentPassword">Current password</label>
+                  <input id="currentPassword" class="input" type="password" />
+                </div>
+                <div class="field">
+                  <label for="newPassword">New password</label>
+                  <input id="newPassword" class="input" type="password" />
+                </div>
+                <div class="field">
+                  <label for="confirmPassword">Confirm new password</label>
+                  <input id="confirmPassword" class="input" type="password" />
+                </div>
+                <div class="row" style="justify-content:flex-end;margin-top:6px">
+                  <button class="btn" type="submit">Update password</button>
+                </div>
+                <div id="passwordSaved" class="muted" style="font-size:.88rem"></div>
+              </form>
+              <div class="note" style="margin-top:14px">
+                Password changes are simulated in this demo. Use the default login (<code>admin@gym.com</code> / <code>admin123</code>) to access the panel.
+              </div>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

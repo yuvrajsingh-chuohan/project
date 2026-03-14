@@ -1,0 +1,443 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+    --main-color: #ff0000;
+    --black: #111;
+    --bg-color: #000;
+    --border: .1rem solid rgba(255,255,255,.1);
+    --box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+}
+
+* {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    transition: .2s linear;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scroll-padding-top: 7rem;
+}
+
+body {
+    background: var(--bg-color);
+    color: #fff;
+}
+
+section {
+    padding: 3rem 9%;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 1rem 3rem;
+    background: transparent;
+    border: .2rem solid var(--main-color);
+    color: #fff;
+    cursor: pointer;
+    font-size: 1.7rem;
+    border-radius: .5rem;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+}
+
+.btn:hover {
+    background: var(--main-color);
+    color: var(--black);
+}
+
+.heading {
+    text-align: center;
+    padding-bottom: 2rem;
+    font-size: 4rem;
+    font-family: 'Oswald', sans-serif;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.heading span {
+    color: var(--main-color);
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: var(--bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 9%;
+    border-bottom: var(--border);
+}
+
+.header .logo {
+    font-size: 3rem;
+    color: #fff;
+    font-weight: bolder;
+    font-family: 'Oswald', sans-serif;
+}
+
+.header .logo span {
+    color: var(--main-color);
+    font-family: 'Oswald', sans-serif;
+}
+
+.header .back-link {
+    font-size: 1.5rem;
+    color: #ccc;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    text-transform: uppercase;
+}
+
+.header .back-link:hover {
+    color: var(--main-color);
+}
+
+.header .navbar a {
+    margin: 0 1rem;
+    font-size: 1.7rem;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.header .navbar a:hover {
+    color: var(--main-color);
+}
+
+.header .icons div {
+    color: #fff;
+    cursor: pointer;
+    font-size: 2.5rem;
+    margin-left: 2rem;
+    display: none;
+}
+
+.header .icons div:hover {
+    color: var(--main-color);
+}
+
+/* Home */
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)), url(https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.home .content {
+    max-width: 60rem;
+}
+
+.home .content h3 {
+    font-size: 3rem;
+    color: #fff;
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+}
+
+.home .content h1 {
+    font-size: 7rem;
+    color: #fff;
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+    line-height: 1.2;
+    margin: 1rem 0;
+}
+
+.home .content h1 span {
+    color: var(--main-color);
+    font-family: 'Oswald', sans-serif;
+}
+
+/* About */
+.about .row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+
+.about .row .image {
+    flex: 1 1 45rem;
+}
+
+.about .row .image img {
+    width: 100%;
+    border-radius: .5rem;
+}
+
+.about .row .content {
+    flex: 1 1 45rem;
+}
+
+.about .row .content h3 {
+    font-size: 3rem;
+    color: #fff;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    line-height: 1.5;
+}
+
+.about .row .content p {
+    font-size: 1.6rem;
+    color: #aaa;
+    padding: 1rem 0;
+    line-height: 2;
+}
+
+/* Services */
+.services .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 2rem;
+}
+
+.services .box-container .box {
+    padding: 3rem;
+    text-align: center;
+    border: var(--border);
+    border-radius: .5rem;
+    background: #111;
+}
+
+.services .box-container .box:hover {
+    background: #222;
+}
+
+.services .box-container .box i {
+    font-size: 5rem;
+    color: var(--main-color);
+    margin-bottom: 1rem;
+}
+
+.services .box-container .box h3 {
+    font-size: 2.2rem;
+    color: #fff;
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+    margin: 1rem 0;
+}
+
+.services .box-container .box p {
+    font-size: 1.5rem;
+    color: #aaa;
+    line-height: 2;
+}
+
+/* Trainers */
+.trainers .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+    gap: 2rem;
+}
+
+.trainers .box-container .box {
+    background: #111;
+    border-radius: .5rem;
+    overflow: hidden;
+    text-align: center;
+    border: var(--border);
+}
+
+.trainers .box-container .box img {
+    width: 100%;
+    height: 30rem;
+    object-fit: cover;
+}
+
+.trainers .box-container .box .content {
+    padding: 2rem;
+}
+
+.trainers .box-container .box .content span {
+    font-size: 1.5rem;
+    color: var(--main-color);
+    text-transform: uppercase;
+}
+
+.trainers .box-container .box .content h3 {
+    font-size: 2.2rem;
+    color: #fff;
+    margin-top: .5rem;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+}
+
+/* Pricing */
+.pricing .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 2rem;
+}
+
+.pricing .box-container .box {
+    background: #111;
+    border-radius: .5rem;
+    text-align: center;
+    padding: 3rem;
+    border: var(--border);
+}
+
+.pricing .box-container .box.active {
+    border-color: var(--main-color);
+    transform: scale(1.05);
+}
+
+.pricing .box-container .box h3 {
+    font-size: 2.5rem;
+    color: #fff;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+}
+
+.pricing .box-container .box .price {
+    font-size: 5rem;
+    color: #fff;
+    font-family: 'Oswald', sans-serif;
+    font-weight: bolder;
+    margin-bottom: 2rem;
+}
+
+.pricing .box-container .box .price span {
+    font-size: 2rem;
+    font-weight: normal;
+}
+
+.pricing .box-container .box .list p {
+    font-size: 1.6rem;
+    color: #aaa;
+    padding: 1rem 0;
+}
+
+.pricing .box-container .box .list p i {
+    color: var(--main-color);
+    padding-right: .5rem;
+}
+
+/* Contact */
+.contact .row {
+    display: flex;
+    justify-content: center;
+}
+
+.contact .row form {
+    flex: 1 1 70rem;
+    max-width: 80rem;
+    padding: 3rem;
+    background: #111;
+    border-radius: .5rem;
+    border: var(--border);
+}
+
+.contact .row form h3 {
+    font-size: 3rem;
+    color: #fff;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.contact .row form .inputBox {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.contact .row form .inputBox input {
+    width: 49%;
+}
+
+.contact .row form .inputBox input,
+.contact .row form textarea {
+    padding: 1.5rem;
+    font-size: 1.6rem;
+    color: #fff;
+    background: #222;
+    border-radius: .5rem;
+    margin: 1rem 0;
+}
+
+.contact .row form textarea {
+    width: 100%;
+    resize: none;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 3rem 9%;
+    border-top: var(--border);
+    margin-top: 2rem;
+}
+
+.footer .credit {
+    font-size: 1.5rem;
+    color: #aaa;
+}
+
+/* Responsive */
+@media (max-width:991px) {
+    html {
+        font-size: 55%;
+    }
+    .header {
+        padding: 2rem;
+    }
+    section {
+        padding: 3rem 2rem;
+    }
+}
+
+@media (max-width:768px) {
+    .header .icons div {
+        display: inline-block;
+    }
+    .header .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #111;
+        border-top: var(--border);
+        border-bottom: var(--border);
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    }
+    .header .navbar.active {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+    }
+    .header .navbar a {
+        display: block;
+        margin: 2rem;
+        font-size: 2rem;
+    }
+    .home .content h1 {
+        font-size: 5rem;
+    }
+    .contact .row form .inputBox input {
+        width: 100%;
+    }
+}
+
+@media (max-width:450px) {
+    html {
+        font-size: 50%;
+    }
+}

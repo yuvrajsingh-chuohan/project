@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Admin Login</title>
+    <link rel="stylesheet" href="stayl.css" />
+  </head>
+  <body data-page="login">
+    <main class="auth">
+      <section class="auth-card" aria-label="Login">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <h2 style="margin:0">Restaurant Admin</h2>
+            <p style="margin:4px 0 0;color:rgba(255,255,255,.7);font-size:13px">Sign in to manage orders, menu, customers & reports.</p>
+          </div>
+        </div>
+
+        <form id="loginForm" class="grid" style="gap:12px">
+          <div class="field">
+            <label for="username">Username</label>
+            <input class="input" type="text" id="username" placeholder="admin" autocomplete="username" required />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input class="input" type="password" id="password" placeholder="••••" autocomplete="current-password" required />
+          </div>
+          <button class="btn primary" type="submit"  ><a href="desbord.html">login</a></button>
+          <div class="auth-actions">
+            <a id="forgotPassword" class="link" href="#">Forgot Password?</a>
+            <span style="color:rgba(255,255,255,.7);font-size:12px">Demo: <strong>admin</strong> / <strong>1234</strong></span>
+          </div>
+        </form>
+      </section>
+    </main>
+    <script src="admin.js"></script>
+  </body>
+</html>

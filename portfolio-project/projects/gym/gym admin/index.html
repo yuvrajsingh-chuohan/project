@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gym Admin · Login</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="auth">
+    <div class="auth-card">
+      <div class="auth-left">
+        <div class="brand">
+          <div class="brand-badge">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="10" width="18" height="4" rx="2" fill="white" />
+              <rect x="6" y="5" width="3" height="14" rx="1.5" fill="white" />
+              <rect x="15" y="5" width="3" height="14" rx="1.5" fill="white" />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <div class="title">PulseFit Admin</div>
+            <div class="sub">Minimal mock dashboard for gyms</div>
+          </div>
+        </div>
+        <h1>Welcome back, coach.</h1>
+        <p>Track members, trainers, plans, and payments in a single, focused panel designed for busy gym owners.</p>
+        <div class="auth-points">
+          <div class="auth-point">
+            <span class="badge success">New</span>
+            <span><strong>Dashboard insights</strong> with lightweight activity charts and recent events.</span>
+          </div>
+          <div class="auth-point">
+            <span class="badge info">UX</span>
+            <span><strong>Responsive layout</strong> that adapts from desktop to mobile without sacrificing clarity.</span>
+          </div>
+          <div class="auth-point">
+            <span class="badge">Mock-only</span>
+            <span><strong>No backend required</strong> — all data is simulated in the browser using localStorage.</span>
+          </div>
+        </div>
+      </div>
+      <div class="auth-right">
+        <h2>Sign in to the panel</h2>
+        <p class="muted">Use the mock admin credentials below to explore the UI.</p>
+        <form id="loginForm" style="margin-top:16px;display:grid;gap:12px">
+          <div class="field">
+            <label for="loginEmail">Email</label>
+            <input id="loginEmail" class="input" type="email" placeholder="admin@gym.com" required />
+          </div>
+          <div class="field">
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" class="input" type="password" placeholder="admin123" required />
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top:4px;width:100%">Sign in</button>
+        </form>
+        <div class="hint-box">
+          <strong>Demo credentials</strong><br />
+          Email: <code>admin@gym.com</code><br />
+          Password: <code>admin123</code>
+        </div>
+        <div id="loginError" class="error"></div>
+        <p class="muted" style="margin-top:18px;font-size:.86rem">
+          This is a portfolio-ready, front-end only template. All actions are simulated — no real accounts or payments are processed.
+        </p>
+      </div>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

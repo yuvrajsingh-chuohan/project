@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reports • Restaurant Admin</title>
+    <link rel="stylesheet" href="stayl.css" />
+  </head>
+  <body data-page="reports">
+    <div id="sidebarOverlay" class="modal-backdrop" style="background:rgba(0,0,0,.35)"></div>
+    <div class="container">
+      <aside id="sidebar" class="sidebar" aria-label="Sidebar Navigation">
+        <div class="brand">
+          <div class="brand-left">
+            <div class="logo" aria-hidden="true"></div>
+            <div class="brand-title">
+              <strong>Restaurant Admin</strong>
+              <span>Manage your store</span>
+            </div>
+          </div>
+          <button id="sidebarClose" class="btn small ghost mobile-toggle" aria-label="Close sidebar">Close</button>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="desbord.html" data-nav="dashboard"><span class="dot"></span>Dashboard</a>
+          <a href="orders.html" data-nav="orders"><span class="dot"></span>Orders</a>
+          <a href="menu.html" data-nav="menu"><span class="dot"></span>Menu</a>
+          <a href="costemar.html" data-nav="customers"><span class="dot"></span>Customers</a>
+          <a href="riport.html" data-nav="reports"><span class="dot"></span>Reports</a>
+          <a href="sting.html" data-nav="settings"><span class="dot"></span>Settings</a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <span class="pill">Signed in as <strong id="sessionUser">admin</strong></span>
+          <button id="logoutBtn" class="btn small danger">Logout</button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button id="sidebarOpen" class="btn small mobile-toggle" aria-label="Open sidebar">Menu</button>
+            <div>
+              <h1>Reports</h1>
+              <div class="subtitle">Daily, weekly, monthly sales. Simple JS chart (no libraries).</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end">
+            <a class="btn" href="orders.html">Manage orders</a>
+          </div>
+        </header>
+
+        <section class="content">
+          <div class="grid cards">
+            <div class="card">
+              <div class="label">Sales Days</div>
+              <div id="reportTotalSales" class="value">—</div>
+              <div class="hint">Days with revenue \(&gt; 0\)</div>
+            </div>
+            <div class="card">
+              <div class="label">Orders (in range)</div>
+              <div id="reportTotalOrders" class="value">—</div>
+              <div class="hint">Excludes cancelled</div>
+            </div>
+            <div class="card">
+              <div class="label">Revenue</div>
+              <div id="reportTotalRevenue" class="value">—</div>
+              <div class="hint">From stored orders</div>
+            </div>
+            <div class="card">
+              <div class="label">Report Range</div>
+              <div style="margin-top:10px">
+                <select id="reportPeriod" class="select" aria-label="Report period">
+                  <option value="daily">Daily</option>
+                  <option value="weekly">Weekly</option>
+                  <option value="monthly">Monthly</option>
+                </select>
+              </div>
+              <div class="hint">Chart updates instantly</div>
+            </div>
+          </div>
+
+          <div class="section">
+            <div class="section-title">
+              <h2>Revenue Chart</h2>
+              <span class="pill">Canvas</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="revenueChart" height="280" aria-label="Revenue chart" role="img"></canvas>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

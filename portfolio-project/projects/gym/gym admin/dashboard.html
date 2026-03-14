@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gym Admin · Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container" data-layout="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="10" width="18" height="4" rx="2" fill="white" />
+            <rect x="6" y="5" width="3" height="14" rx="1.5" fill="white" />
+            <rect x="15" y="5" width="3" height="14" rx="1.5" fill="white" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="title">PulseFit Admin</div>
+          <div class="sub">Gym control panel</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="dashboard.html" data-page="dashboard.html">
+          <span class="icon">📊</span>
+          <span class="label">Dashboard</span>
+        </a>
+        <a href="members.html" data-page="members.html">
+          <span class="icon">👥</span>
+          <span class="label">Members</span>
+        </a>
+        <a href="trainers.html" data-page="trainers.html">
+          <span class="icon">🏋️</span>
+          <span class="label">Trainers</span>
+        </a>
+        <a href="plans.html" data-page="plans.html">
+          <span class="icon">📝</span>
+          <span class="label">Plans</span>
+        </a>
+        <a href="messages.html" data-page="messages.html">
+          <span class="icon">💬</span>
+          <span class="label">Messages</span>
+        </a>
+        <a href="payments.html" data-page="payments.html">
+          <span class="icon">💳</span>
+          <span class="label">Payments</span>
+        </a>
+        <a href="settings.html" data-page="settings.html">
+          <span class="icon">⚙️</span>
+          <span class="label">Settings</span>
+        </a>
+        <div class="spacer"></div>
+        <div class="logout">
+          <a href="#" data-action="logout">
+            <span class="icon">⏏</span>
+            <span class="label">Logout</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="btn-icon" type="button" data-action="toggle-sidebar" aria-label="Toggle navigation">
+          ☰
+        </button>
+        <div class="search">
+          <span class="muted">⌕</span>
+          <input type="search" placeholder="Quick search (mock)" data-global-search />
+        </div>
+        <div class="topbar-right">
+          <div class="pill">
+            <span>🔔</span>
+            <span data-bind="notif-count">0</span>
+          </div>
+          <div class="pill">
+            <span class="avatar"></span>
+            <span>
+              <strong data-bind="profile-name">Admin</strong><br />
+              <span class="muted" style="font-size:.8rem" data-bind="profile-role">Owner</span>
+            </span>
+          </div>
+        </div>
+      </header>
+      <div class="content">
+        <div class="page-head">
+          <div>
+            <h1>Dashboard</h1>
+            <div class="meta">High-level overview of your gym today.</div>
+          </div>
+          <div class="controls">
+            <button class="btn btn-ghost" type="button">Export snapshot</button>
+            <button class="btn btn-primary" type="button">New quick action</button>
+          </div>
+        </div>
+
+        <section class="grid cards">
+          <article class="card stat">
+            <div class="card-body">
+              <div class="card-title">Total Members</div>
+              <div class="card-sub">All active and inactive accounts.</div>
+              <div class="value" id="kpiMembers">0</div>
+              <div class="trend">
+                <span class="badge success">+18% vs last month</span>
+              </div>
+            </div>
+          </article>
+          <article class="card stat">
+            <div class="card-body">
+              <div class="card-title">Active Plans</div>
+              <div class="card-sub">Plans currently available to sell.</div>
+              <div class="value" id="kpiPlans">0</div>
+              <div class="trend">
+                <span class="badge info">3 tiers · mock</span>
+              </div>
+            </div>
+          </article>
+          <article class="card stat">
+            <div class="card-body">
+              <div class="card-title">Active Trainers</div>
+              <div class="card-sub">Trainers currently on the schedule.</div>
+              <div class="value" id="kpiTrainers">0</div>
+              <div class="trend">
+                <span class="badge success">On track</span>
+              </div>
+            </div>
+          </article>
+          <article class="card stat">
+            <div class="card-body">
+              <div class="card-title">Unread Messages</div>
+              <div class="card-sub">Member questions & billing issues.</div>
+              <div class="value" id="kpiMessages">0</div>
+              <div class="trend">
+                <span class="badge warning">Respond within 24h</span>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="two-col" style="margin-top:18px">
+          <article class="card">
+            <div class="card-body">
+              <div class="row" style="justify-content:space-between;margin-bottom:10px">
+                <div>
+                  <div class="card-title">Member activity</div>
+                  <div class="card-sub">Mock monthly check-ins & new signups.</div>
+                </div>
+                <div class="row">
+                  <span class="badge">Last 12 months · mock</span>
+                </div>
+              </div>
+              <div class="chart">
+                <canvas id="activityChart"></canvas>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <div class="row" style="justify-content:space-between;margin-bottom:8px">
+                <div>
+                  <div class="card-title">Recent activity</div>
+                  <div class="card-sub">Key changes made in the last few days.</div>
+                </div>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>User</th>
+                      <th>Action</th>
+                      <th>When</th>
+                    </tr>
+                  </thead>
+                  <tbody id="activityTbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section style="margin-top:18px">
+          <div class="note">
+            This dashboard is front-end only and uses <strong>localStorage</strong> with seeded mock data. Reloading keeps your changes in this browser, but nothing is sent to a server.
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

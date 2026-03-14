@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu Management • Restaurant Admin</title>
+    <link rel="stylesheet" href="stayl.css" />
+  </head>
+  <body data-page="menu">
+    <div id="sidebarOverlay" class="modal-backdrop" style="background:rgba(0,0,0,.35)"></div>
+    <div class="container">
+      <aside id="sidebar" class="sidebar" aria-label="Sidebar Navigation">
+        <div class="brand">
+          <div class="brand-left">
+            <div class="logo" aria-hidden="true"></div>
+            <div class="brand-title">
+              <strong>Restaurant Admin</strong>
+              <span>Manage your store</span>
+            </div>
+          </div>
+          <button id="sidebarClose" class="btn small ghost mobile-toggle" aria-label="Close sidebar">Close</button>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="desbord.html" data-nav="dashboard"><span class="dot"></span>Dashboard</a>
+          <a href="#" data-nav="orders"><span class="dot"></span>Orders</a>
+          <a href="menu.html" data-nav="menu"><span class="dot"></span>Menu</a>
+          <a href="costemar.html" data-nav="customers"><span class="dot"></span>Customers</a>
+          <a href="riport.html" data-nav="reports"><span class="dot"></span>Reports</a>
+          <a href="sting.html" data-nav="settings"><span class="dot"></span>Settings</a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <span class="pill">Signed in as <strong id="sessionUser">admin</strong></span>
+          <button id="logoutBtn" class="btn small danger">Logout</button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button id="sidebarOpen" class="btn small mobile-toggle" aria-label="Open sidebar">Menu</button>
+            <div>
+              <h1>Menu Management</h1>
+              <div class="subtitle">Add, edit, delete items. Search and filter by category.</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end">
+            <button id="newMenuBtn" class="btn primary">Add Menu Item</button>
+          </div>
+        </header>
+
+        <section class="content">
+          <div class="section">
+            <div class="section-title">
+              <h2>Menu Items</h2>
+              <span class="pill">Images optional</span>
+            </div>
+
+            <div class="toolbar" style="margin-bottom:12px">
+              <div class="toolbar-left">
+                <div class="field" style="min-width:260px">
+                  <label for="menuSearch">Search</label>
+                  <input id="menuSearch" class="input" placeholder="Name or category..." />
+                </div>
+                <div class="field" style="min-width:220px">
+                  <label for="menuCategoryFilter">Category</label>
+                  <select id="menuCategoryFilter" class="select">
+                    <option value="All">All categories</option>
+                  </select>
+                </div>
+              </div>
+              <div class="toolbar-right">
+                <a class="btn" href="#">Create order</a>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table aria-label="Menu items table" style="min-width:760px">
+                <thead>
+                  <tr>
+                    <th>Image</th>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="menuTbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="menuModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Menu modal">
+      <div class="modal">
+        <div class="modal-header">
+          <strong id="menuModalTitle">Menu Item</strong>
+          <button id="menuModalClose" class="btn small">Close</button>
+        </div>
+        <div id="menuModalBody" class="modal-body"></div>
+      </div>
+    </div>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

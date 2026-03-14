@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard · NovaBoard Admin</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page">
+    <div class="sidebar-backdrop" data-sidebar-backdrop></div>
+
+    <aside class="sidebar sidebar--mobile sidebar--mobile-hidden" data-sidebar>
+      <div class="sidebar__brand">
+        <div class="sidebar__logo">
+          <span>Ｎ</span>
+        </div>
+        <div class="sidebar__title">
+          <span class="sidebar__title-main">NovaBoard</span>
+          <span class="sidebar__title-sub">Admin Console</span>
+        </div>
+      </div>
+
+      <nav class="sidebar__nav" aria-label="Main navigation">
+        <p class="sidebar__section-label">Overview</p>
+        <a href="dashboard.html" class="sidebar__link sidebar__link--active">
+          <i class="fa-solid fa-gauge-high"></i>
+          <span>Dashboard</span>
+          <span class="sidebar__pill">Live</span>
+        </a>
+        <a href="projects.html" class="sidebar__link">
+          <i class="fa-solid fa-folder-tree"></i>
+          <span>Projects</span>
+        </a>
+        <a href="users.html" class="sidebar__link">
+          <i class="fa-solid fa-users"></i>
+          <span>Users</span>
+        </a>
+        <a href="messages.html" class="sidebar__link">
+          <i class="fa-solid fa-envelope-open-text"></i>
+          <span>Messages</span>
+          <span class="sidebar__pill">12</span>
+        </a>
+        <a href="settings.html" class="sidebar__link">
+          <i class="fa-solid fa-sliders"></i>
+          <span>Settings</span>
+        </a>
+
+        <p class="sidebar__section-label">System</p>
+        <a href="#" class="sidebar__link">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Analytics</span>
+        </a>
+        <a href="#" class="sidebar__link" data-logout>
+          <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          <span>Logout</span>
+        </a>
+      </nav>
+
+      <div class="sidebar__footer">
+        <div class="sidebar__user">
+          <div class="avatar">
+            <span>A</span>
+          </div>
+          <div class="sidebar__user-info">
+            <span class="sidebar__user-name">Alex Admin</span>
+            <span class="sidebar__user-role">Super Admin</span>
+          </div>
+        </div>
+        <button class="btn-icon" data-logout title="Logout">
+          <i class="fa-solid fa-power-off"></i>
+        </button>
+      </div>
+    </aside>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Main navigation">
+        <div class="sidebar__brand">
+          <div class="sidebar__logo">
+            <span>Ｎ</span>
+          </div>
+          <div class="sidebar__title">
+            <span class="sidebar__title-main">NovaBoard</span>
+            <span class="sidebar__title-sub">Admin Console</span>
+          </div>
+        </div>
+
+        <nav class="sidebar__nav">
+          <p class="sidebar__section-label">Overview</p>
+          <a href="dashboard.html" class="sidebar__link sidebar__link--active">
+            <i class="fa-solid fa-gauge-high"></i>
+            <span>Dashboard</span>
+            <span class="sidebar__pill">Live</span>
+          </a>
+          <a href="projects.html" class="sidebar__link">
+            <i class="fa-solid fa-folder-tree"></i>
+            <span>Projects</span>
+          </a>
+          <a href="users.html" class="sidebar__link">
+            <i class="fa-solid fa-users"></i>
+            <span>Users</span>
+          </a>
+          <a href="messages.html" class="sidebar__link">
+            <i class="fa-solid fa-envelope-open-text"></i>
+            <span>Messages</span>
+            <span class="sidebar__pill">12</span>
+          </a>
+          <a href="settings.html" class="sidebar__link">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Settings</span>
+          </a>
+
+          <p class="sidebar__section-label">System</p>
+          <a href="#" class="sidebar__link">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Analytics</span>
+          </a>
+          <a href="#" class="sidebar__link" data-logout>
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            <span>Logout</span>
+          </a>
+        </nav>
+
+        <div class="sidebar__footer">
+          <div class="sidebar__user">
+            <div class="avatar">
+              <span>A</span>
+            </div>
+            <div class="sidebar__user-info">
+              <span class="sidebar__user-name">Alex Admin</span>
+              <span class="sidebar__user-role">Super Admin</span>
+            </div>
+          </div>
+          <button class="btn-icon" data-logout title="Logout">
+            <i class="fa-solid fa-power-off"></i>
+          </button>
+        </div>
+      </aside>
+
+      <main class="layout__main">
+        <header class="topbar">
+          <div class="topbar__left">
+            <button class="menu-toggle" data-toggle-sidebar aria-label="Toggle navigation">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+            <div>
+              <div class="pill-label">
+                <span class="status-dot status-dot--active"></span>
+                Realtime snapshot · Today
+              </div>
+              <div class="topbar__page-title">Dashboard overview</div>
+              <div class="topbar__page-subtitle">
+                Monitor users, projects, messages and visitor activity at a glance.
+              </div>
+            </div>
+          </div>
+
+          <div class="topbar__search">
+            <input
+              type="search"
+              class="form-control"
+              placeholder="Search anything in NovaBoard..."
+              aria-label="Search"
+            />
+          </div>
+
+          <div class="topbar__actions">
+            <button class="btn-ghost btn">
+              <i class="fa-regular fa-circle-question"></i>
+              <span>Support</span>
+            </button>
+            <button class="btn-icon" title="Notifications">
+              <i class="fa-regular fa-bell"></i>
+            </button>
+          </div>
+        </header>
+
+        <section class="content" aria-label="Dashboard content">
+          <div class="grid grid--stats">
+            <article class="card">
+              <header class="card__header">
+                <div>
+                  <h2 class="card__title">Total Users</h2>
+                  <p class="card__subtitle">All active and invited accounts</p>
+                </div>
+                <span class="badge badge-success">
+                  <i class="fa-solid fa-arrow-trend-up"></i>
+                  +18.4%
+                </span>
+              </header>
+              <div>
+                <div class="card__kpi-value">12,480</div>
+                <div class="card__kpi-label">
+                  <span class="kpi-text-sm kpi-trend-up">
+                    <i class="fa-solid fa-circle-up"></i>
+                    +1,940 new this month
+                  </span>
+                </div>
+              </div>
+              <footer class="card__footer">
+                <span>Conversion rate • 43%</span>
+                <span class="chip">
+                  <span class="chip-dot chip-dot--green"></span>
+                  Users
+                </span>
+              </footer>
+            </article>
+
+            <article class="card">
+              <header class="card__header">
+                <div>
+                  <h2 class="card__title">Total Projects</h2>
+                  <p class="card__subtitle">Live and in-review pipelines</p>
+                </div>
+                <span class="badge badge-warning">
+                  <i class="fa-solid fa-circle-half-stroke"></i>
+                  Stable
+                </span>
+              </header>
+              <div>
+                <div class="card__kpi-value">248</div>
+                <div class="card__kpi-label">
+                  <span class="kpi-text-sm">
+                    36 projects scheduled to launch this quarter
+                  </span>
+                </div>
+              </div>
+              <footer class="card__footer">
+                <span>Success rate • 92%</span>
+                <span class="chip">
+                  <span class="chip-dot chip-dot--white"></span>
+                  Projects
+                </span>
+              </footer>
+            </article>
+
+            <article class="card">
+              <header class="card__header">
+                <div>
+                  <h2 class="card__title">Messages</h2>
+                  <p class="card__subtitle">New conversations and replies</p>
+                </div>
+                <span class="badge badge-danger">
+                  <i class="fa-solid fa-inbox"></i>
+                  12 open
+                </span>
+              </header>
+              <div>
+                <div class="card__kpi-value">1,283</div>
+                <div class="card__kpi-label">
+                  <span class="kpi-text-sm kpi-trend-up">
+                    89% resolved within 24 hours
+                  </span>
+                </div>
+              </div>
+              <footer class="card__footer">
+                <span>Avg. reply time • 3m</span>
+                <span class="chip">
+                  <span class="chip-dot chip-dot--orange"></span>
+                  Inbox
+                </span>
+              </footer>
+            </article>
+
+            <article class="card">
+              <header class="card__header">
+                <div>
+                  <h2 class="card__title">Visitors</h2>
+                  <p class="card__subtitle">Unique sessions across all products</p>
+                </div>
+                <span class="badge badge-success">
+                  <i class="fa-solid fa-sparkles"></i>
+                  New high
+                </span>
+              </header>
+              <div>
+                <div class="card__kpi-value">82,310</div>
+                <div class="card__kpi-label">
+                  <span class="kpi-text-sm">
+                    Organic traffic up <span class="kpi-trend-up">+24%</span>
+                  </span>
+                </div>
+              </div>
+              <footer class="card__footer">
+                <span>Bounce rate • 31%</span>
+                <span class="chip">
+                  <span class="chip-dot chip-dot--green"></span>
+                  Visitors
+                </span>
+              </footer>
+            </article>
+          </div>
+
+          <div class="grid grid--two">
+            <section class="card card--soft" aria-label="Analytics overview">
+              <header class="card__header">
+                <div>
+                  <h2 class="card__title">Analytics</h2>
+                  <p class="card__subtitle">Sessions, conversions and retention (UI only)</p>
+                </div>
+                <div class="pill-tab-group" aria-hidden="true">
+                  <button class="pill-tab pill-tab--active">30d</button>
+                  <button class="pill-tab">90d</button>
+                  <button class="pill-tab">12m</button>
+                </div>
+              </header>
+
+              <div class="chart-placeholder" role="img" aria-label="Analytics chart placeholder">
+                <div class="chart-placeholder__grid"></div>
+                <div class="chart-placeholder__lines">
+                  <div class="chart-placeholder__line chart-placeholder__line--1"></div>
+                  <div class="chart-placeholder__line chart-placeholder__line--2"></div>
+                  <div class="chart-placeholder__line chart-placeholder__line--3"></div>
+                </div>
+
+                <div class="chart-placeholder__dots">
+                  <div class="chart-placeholder__dot chart-placeholder__dot--green"></div>
+                  <div class="chart-placeholder__dot chart-placeholder__dot--white"></div>
+                  <div class="chart-placeholder__dot chart-placeholder__dot--orange"></div>
+                  <div class="chart-placeholder__dot chart-placeholder__dot--green"></div>
+                </div>
+
+                <div class="chart-placeholder__label">
+                  <span class="chip-dot chip-dot--white"></span>
+                  Sessions
+                  <span>·</span>
+                  18.3k
+                  <span class="kpi-trend-up">+21%</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="table-wrapper table-wrapper--soft" aria-label="Recent activity">
+              <header class="page-header">
+                <div class="page-header__title-block">
+                  <h2 class="page-header__title">Recent activity</h2>
+                  <p class="page-header__subtitle">Latest events across users and projects</p>
+                </div>
+                <div class="page-header__actions">
+                  <span class="badge-pill">
+                    <i class="fa-regular fa-clock"></i>
+                    Last updated · 2 min ago
+                  </span>
+                </div>
+              </header>
+
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Event</th>
+                    <th>User</th>
+                    <th>Channel</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <div class="table__message-preview">
+                        New project "Aurora Launch" created
+                      </div>
+                      <div class="table__row-meta">Workspace · Product</div>
+                    </td>
+                    <td>
+                      <div class="avatar-group">
+                        <div class="avatar">
+                          <span>M</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td>Web</td>
+                    <td>Today · 08:21</td>
+                    <td>
+                      <span class="badge badge-success">Live</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="table__message-preview">
+                        Permissions updated for "Design Ops"
+                      </div>
+                      <div class="table__row-meta">Security · Access</div>
+                    </td>
+                    <td>
+                      <div class="avatar-group">
+                        <div class="avatar">
+                          <span>S</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td>Dashboard</td>
+                    <td>Today · 07:48</td>
+                    <td>
+                      <span class="badge badge-warning">Review</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="table__message-preview">
+                        32 new users joined "Marketing Hub"
+                      </div>
+                      <div class="table__row-meta">Growth · Users</div>
+                    </td>
+                    <td>
+                      <div class="avatar-group">
+                        <div class="avatar">
+                          <span>A</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td>API</td>
+                    <td>Yesterday · 19:05</td>
+                    <td>
+                      <span class="badge badge-success">Healthy</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="table__message-preview">
+                        Error rate spiked on "Billing Edge"
+                      </div>
+                      <div class="table__row-meta">Reliability · Alerts</div>
+                    </td>
+                    <td>
+                      <div class="avatar-group">
+                        <div class="avatar">
+                          <span>J</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td>Monitoring</td>
+                    <td>Yesterday · 14:27</td>
+                    <td>
+                      <span class="badge badge-danger">Investigating</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="pagination">
+                <span>Showing last 4 events</span>
+                <div class="pagination__controls">
+                  <button class="pagination__btn" aria-label="Previous page">
+                    <i class="fa-solid fa-chevron-left fa-xs"></i>
+                  </button>
+                  <button class="pagination__btn" aria-label="Next page">
+                    <i class="fa-solid fa-chevron-right fa-xs"></i>
+                  </button>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+

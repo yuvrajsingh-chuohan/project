@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Portfo<span>lio.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="admin/admin-panel/login.html" class="admin-link">Admin</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Yuvraj singh</h1>
+            <h3>And I'm a <span class="multiple-text">Frontend Developer</span></h3>
+            <p>Passionate about creating interactive, modern, and fully responsive websites. I specialize in building user-friendly web experiences with clean code and creative design.</p>
+            <div class="social-media">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <a href="#projects" class="btn">View Projects</a>
+        </div>
+        <div class="home-img">
+            <!-- img -->
+            <img src="images/yuvraj.png" alt="Developer Image" class="profile-placeholder">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-img">
+            <img src="images/yuvraj.png" alt="Developer Image" class="profile-placeholder">
+        </div>
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Frontend Developer & UI/UX Designer</h3>
+            <p>I am a highly motivated Frontend Developer dedicated to creating aesthetically pleasing and highly functional web interfaces. With a strong command of modern web technologies, I transform design concepts into interactive digital realities. I enjoy solving complex problems through elegant code and constantly strive to stay updated with the latest industry trends. My focus is always on delivering a seamless user experience that balances design and performance.</p>
+            <div class="about-stats">
+                <div class="stat-box">
+                    <h4>project</h4>
+                    <p> Experienc</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Fresher</h4>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-box">
+                    <h4>100%</h4>
+                    <p> User Friendly Design
+</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <i class="fab fa-html5 skill-icon" style="color: #E34F26;"></i>
+                <h3>HTML5</h3>
+                <p>Semantic structuring, accessibility, and modern markup.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-css3-alt skill-icon" style="color: #1572B6;"></i>
+                <h3>CSS3</h3>
+                <p>Advanced layouts, flexbox, grid, and animations.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-js skill-icon" style="color: #F7DF1E;"></i>
+                <h3>JavaScript</h3>
+                <p>DOM manipulation, ES6+ features, and dynamic UI.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-bootstrap skill-icon" style="color: #7952B3;"></i>
+                <h3>Bootstrap</h3>
+                <p>Rapid prototyping and responsive UI components.</p>
+            </div>
+            <div class="skill-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" alt="Tailwind" class="skill-img" style="width: 60px; height: 60px; margin-bottom: 1rem;">
+                <h3>Tailwind CSS</h3>
+                <p>Utility-first styling for custom designs.</p>
+            </div>
+            <div class="skill-card">
+                <!-- jQuery doesn't have a standard FA icon in free tier, using text or custom styled box -->
+                <div class="jq-icon" style="color: #0769AD; font-weight: bold; font-size: 3rem; margin-bottom: 1rem;">jQ</div>
+                <h3>jQuery</h3>
+                <p>Simplified DOM manipulation and AJAX.</p>
+            </div>
+
+            <!-- wor pres  -->
+             <div class="skill-card">
+    <i class="fa-brands fa-wordpress" style="color:#21759B; font-size:3rem; margin-bottom:1rem;"></i>
+    <h3>WordPress</h3>
+    <p>Building responsive websites and managing content easily.</p>
+</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+        <div class="projects-container">
+            
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600&auto=format&fit=crop" alt="Gym Website">
+                    <div class="project-overlay">
+                        <a href="projects/gym/index.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>FitLife Gym</h3>
+                    <p>A modern, full-featured fitness center website with trainer profiles, membership plans, and a contact form.</p>
+                    <a href="projects/gym/index.html" class="btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop" alt="Restaurant Website">
+                    <div class="project-overlay">
+                        <a href="projects/restaurant/index.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Gourmet Restaurant</h3>
+                    <p>An elegant dining experience website showcasing a digital menu, special dishes, gallery, and table reservations.</p>
+                    <a href="projects/restaurant/index.html" class="btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?q=80&w=600&auto=format&fit=crop" alt="Ecommerce Website">
+                    <div class="project-overlay">
+                        <a href="projects/ecommerce/index.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>TechStore Ecommerce</h3>
+                    <p>A fully responsive online store featuring a product grid, shopping cart functionality using LocalStorage.</p>
+                    <a href="projects/Ecommerce-website/index.html" class="btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=600&auto=format&fit=crop" alt="Tourism Website">
+                    <div class="project-overlay">
+                        <a href="projects/torisam/h.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Wanderlust Travel</h3>
+                    <p>A beautiful tourism platform allowing users to explore popular destinations, view tour packages, and book trips.</p>
+                    <a href="projects/torisam/h.html" class="btn">View Project</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+        <form id="contactForm">
+            <div class="input-box">
+                <input type="text" id="contactName" placeholder="Full Name" required>
+                <input type="email" id="contactEmail" placeholder="Email Address" required>
+            </div>
+            <div class="input-box">
+                <input type="tel" id="contactPhone" placeholder="8209276984" required>
+                <input type="text" id="contactSubject" placeholder="yuvrajsinghchouhan000@gmail.com" required>
+            </div>
+            <textarea id="contactMessage" cols="30" rows="10" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by Alex Doe | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

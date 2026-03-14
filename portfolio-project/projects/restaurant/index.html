@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="../../index.html" class="back-link"><i class="fas fa-arrow-left"></i> Portfolio</a>
+        <a href="#" class="logo"><i class="fas fa-utensils"></i> Gourmet.</a>
+        
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#special">Specials</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reservation">Reservation</a>
+            <a href="admin/indext.html">admin</a>
+        </nav>
+
+        <div class="icons">
+            <div class="fas fa-bars" id="menu-btn"></div>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="content">
+            <span class="sub-heading">Welcome to Gourmet</span>
+            <h3>Experience The True Taste</h3>
+            <p>Indulge in an exquisite culinary journey where every dish is a masterpiece crafted with passion and fresh ingredients.</p>
+            <a href="#menu" class="btn">Explore Menu</a>
+        </div>
+        <div class="image">
+            <img src="https://i.pinimg.com/736x/43/fc/2c/43fc2cbb8acf3a7c531b2046381f6448.jpg" alt="Delicious Food">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h3 class="sub-heading">About Us</h3>
+        <h1 class="heading">Why Choose Us?</h1>
+        <div class="row">
+            <div class="image">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop" alt="Restaurant Interior">
+            </div>
+            <div class="content">
+                <h3>Best Food In The Country</h3>
+                <p>Since 1995, Gourmet has been serving authentic flavors in a warm, family-friendly atmosphere. Our chefs bring years of experience and a passion for fine dining to your table.</p>
+                <p>We source our ingredients locally to ensure freshness and support our community. Come and taste the difference.</p>
+                <div class="icons-container">
+                    <div class="icons">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Free Delivery</span>
+                    </div>
+                    <div class="icons">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span>Easy Payments</span>
+                    </div>
+                    <div class="icons">
+                        <i class="fas fa-headset"></i>
+                        <span>24/7 Service</span>
+                    </div>
+                </div>
+                <a href="#menu" class="btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section (Dynamic from LocalStorage) -->
+    <section class="menu" id="menu">
+        <h3 class="sub-heading">Our Menu</h3>
+        <h1 class="heading">Today's Speciality</h1>
+        
+        <div class="box-container" id="menu-container">
+            <!-- Menu Items injected via JS -->
+        </div>
+    </section>
+
+    <!-- Special Details Section -->
+    <section class="special" id="special">
+        <h3 class="sub-heading">Chef's Special</h3>
+        <h1 class="heading">Featured Dishes</h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=400&auto=format&fit=crop" alt="Signature Dish">
+                <h3>Grilled Salmon Steak</h3>
+                <p>Served with asparagus and lemon butter sauce. A healthy and delicious choice.</p>
+            </div>
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=400&auto=format&fit=crop" alt="Signature Dish 2">
+                <h3>Neapolitan Pizza</h3>
+                <p>Authentic wood-fired pizza with San Marzano tomatoes and fresh mozzarella.</p>
+            </div>
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?q=80&w=400&auto=format&fit=crop" alt="Signature Dish 3">
+                <h3>Truffle Pasta</h3>
+                <p>Handmade tagliatelle tossed in a rich, creamy black truffle sauce.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <h3 class="sub-heading">Gallery</h3>
+        <h1 class="heading">Our Atmosphere</h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=400&auto=format&fit=crop" alt="Gallery image">
+                <div class="icon"><i class="fas fa-eye"></i></div>
+            </div>
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=400&auto=format&fit=crop" alt="Gallery image">
+                <div class="icon"><i class="fas fa-eye"></i></div>
+            </div>
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=400&auto=format&fit=crop" alt="Gallery image">
+                <div class="icon"><i class="fas fa-eye"></i></div>
+            </div>
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=400&auto=format&fit=crop" alt="Gallery image">
+                <div class="icon"><i class="fas fa-eye"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation/Contact Section -->
+    <section class="reservation" id="reservation">
+        <h3 class="sub-heading">Book A Table</h3>
+        <h1 class="heading">Contact Us Now</h1>
+        <form action="" id="restaurant-form">
+            <div class="inputBox">
+                <div class="input">
+                    <span>Your Name</span>
+                    <input type="text" id="rName" placeholder="Enter your name" required>
+                </div>
+                <div class="input">
+                    <span>Your Number</span>
+                    <input type="number" id="rPhone" placeholder="Enter your number" required>
+                </div>
+            </div>
+            <div class="inputBox">
+                <div class="input">
+                    <span>Your Order/Inquiry</span>
+                    <input type="text" id="rSubject" placeholder="Food Name / Reservation" required>
+                </div>
+                <div class="input">
+                    <span>Food Category/Guests</span>
+                    <input type="text" id="rDetails" placeholder="Details" required>
+                </div>
+            </div>
+            <div class="inputBox">
+                <div class="input">
+                    <span>How Much</span>
+                    <input type="number" placeholder="Quantity or Persons">
+                </div>
+                <div class="input">
+                    <span>Date and Time</span>
+                    <input type="datetime-local">
+                </div>
+            </div>
+            
+            <div class="inputBox">
+                <div class="input" style="width: 100%;">
+                    <span>Your Message</span>
+                    <textarea id="rMessage" placeholder="Any special requests?" cols="30" rows="5" required></textarea>
+                    <input type="hidden" id="rEmail" value="Not provided">
+                </div>
+            </div>
+            <input type="submit" value="Book Now" class="btn">
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer">
+        <div class="credit">Created by Alex Doe | All Rights Reserved.</div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

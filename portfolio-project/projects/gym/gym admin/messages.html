@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gym Admin · Messages</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container" data-layout="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="10" width="18" height="4" rx="2" fill="white" />
+            <rect x="6" y="5" width="3" height="14" rx="1.5" fill="white" />
+            <rect x="15" y="5" width="3" height="14" rx="1.5" fill="white" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="title">PulseFit Admin</div>
+          <div class="sub">Gym control panel</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="dashboard.html" data-page="dashboard.html">
+          <span class="icon">📊</span><span class="label">Dashboard</span>
+        </a>
+        <a href="members.html" data-page="members.html">
+          <span class="icon">👥</span><span class="label">Members</span>
+        </a>
+        <a href="trainers.html" data-page="trainers.html">
+          <span class="icon">🏋️</span><span class="label">Trainers</span>
+        </a>
+        <a href="plans.html" data-page="plans.html">
+          <span class="icon">📝</span><span class="label">Plans</span>
+        </a>
+        <a href="messages.html" data-page="messages.html">
+          <span class="icon">💬</span><span class="label">Messages</span>
+        </a>
+        <a href="payments.html" data-page="payments.html">
+          <span class="icon">💳</span><span class="label">Payments</span>
+        </a>
+        <a href="settings.html" data-page="settings.html">
+          <span class="icon">⚙️</span><span class="label">Settings</span>
+        </a>
+        <div class="spacer"></div>
+        <div class="logout">
+          <a href="#" data-action="logout">
+            <span class="icon">⏏</span><span class="label">Logout</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="btn-icon" type="button" data-action="toggle-sidebar" aria-label="Toggle navigation">☰</button>
+        <div class="search">
+          <span class="muted">⌕</span>
+          <input id="messagesSearch" type="search" placeholder="Search inbox by name, subject…" />
+        </div>
+        <div class="topbar-right">
+          <div class="pill">
+            <span>🔔</span>
+            <span data-bind="notif-count">0</span>
+          </div>
+          <div class="pill">
+            <span class="avatar"></span>
+            <span>
+              <strong data-bind="profile-name">Admin</strong><br />
+              <span class="muted" style="font-size:.8rem" data-bind="profile-role">Owner</span>
+            </span>
+          </div>
+        </div>
+      </header>
+      <div class="content">
+        <div class="page-head">
+          <div>
+            <h1>Messages</h1>
+            <div class="meta">Central inbox for member questions and billing issues.</div>
+          </div>
+          <div class="controls">
+            <select id="messagesStatus" class="input" style="min-width:150px">
+              <option value="All">All</option>
+              <option value="Unread">Unread</option>
+              <option value="Read">Read</option>
+            </select>
+          </div>
+        </div>
+
+        <section class="card">
+          <div class="card-body">
+            <div class="row" style="justify-content:space-between;margin-bottom:8px">
+              <span class="badge info" id="messagesCount">0 shown</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Status</th>
+                    <th>From</th>
+                    <th>Subject</th>
+                    <th>Date</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="messagesTbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal" data-modal="message" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <div class="modal-title">Message</div>
+          <div class="card-sub">Conversation preview only — replying is not wired.</div>
+        </div>
+        <button class="btn-icon" type="button" data-action="close-modal" data-close="message">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="field">
+          <label>From</label>
+          <div id="msgFrom" class="muted"></div>
+        </div>
+        <div class="field" style="margin-top:8px">
+          <label>Subject</label>
+          <div id="msgSubject" class="muted"></div>
+        </div>
+        <div class="field" style="margin-top:8px">
+          <label>Date</label>
+          <div id="msgDate" class="muted"></div>
+        </div>
+        <div class="divider"></div>
+        <div class="field">
+          <label>Message</label>
+          <div id="msgBody" style="white-space:pre-wrap;line-height:1.55"></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost" type="button" data-action="close-modal" data-close="message">Close</button>
+        <button class="btn btn-primary" type="button">Reply (UI only)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

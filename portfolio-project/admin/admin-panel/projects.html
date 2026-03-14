@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects · NovaBoard Admin</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page">
+    <div class="sidebar-backdrop" data-sidebar-backdrop></div>
+
+    <aside class="sidebar sidebar--mobile sidebar--mobile-hidden" data-sidebar>
+      <div class="sidebar__brand">
+        <div class="sidebar__logo">
+          <span>Ｎ</span>
+        </div>
+        <div class="sidebar__title">
+          <span class="sidebar__title-main">NovaBoard</span>
+          <span class="sidebar__title-sub">Admin Console</span>
+        </div>
+      </div>
+
+      <nav class="sidebar__nav" aria-label="Main navigation">
+        <p class="sidebar__section-label">Overview</p>
+        <a href="dashboard.html" class="sidebar__link">
+          <i class="fa-solid fa-gauge-high"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="projects.html" class="sidebar__link sidebar__link--active">
+          <i class="fa-solid fa-folder-tree"></i>
+          <span>Projects</span>
+        </a>
+        <a href="users.html" class="sidebar__link">
+          <i class="fa-solid fa-users"></i>
+          <span>Users</span>
+        </a>
+        <a href="messages.html" class="sidebar__link">
+          <i class="fa-solid fa-envelope-open-text"></i>
+          <span>Messages</span>
+        </a>
+        <a href="settings.html" class="sidebar__link">
+          <i class="fa-solid fa-sliders"></i>
+          <span>Settings</span>
+        </a>
+
+        <p class="sidebar__section-label">System</p>
+        <a href="#" class="sidebar__link">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Analytics</span>
+        </a>
+        <a href="#" class="sidebar__link" data-logout>
+          <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          <span>Logout</span>
+        </a>
+      </nav>
+
+      <div class="sidebar__footer">
+        <div class="sidebar__user">
+          <div class="avatar">
+            <span>A</span>
+          </div>
+          <div class="sidebar__user-info">
+            <span class="sidebar__user-name">Alex Admin</span>
+            <span class="sidebar__user-role">Super Admin</span>
+          </div>
+        </div>
+        <button class="btn-icon" data-logout title="Logout">
+          <i class="fa-solid fa-power-off"></i>
+        </button>
+      </div>
+    </aside>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Main navigation">
+        <div class="sidebar__brand">
+          <div class="sidebar__logo">
+            <span>Ｎ</span>
+          </div>
+          <div class="sidebar__title">
+            <span class="sidebar__title-main">NovaBoard</span>
+            <span class="sidebar__title-sub">Admin Console</span>
+          </div>
+        </div>
+
+        <nav class="sidebar__nav">
+          <p class="sidebar__section-label">Overview</p>
+          <a href="dashboard.html" class="sidebar__link">
+            <i class="fa-solid fa-gauge-high"></i>
+            <span>Dashboard</span>
+          </a>
+          <a href="projects.html" class="sidebar__link sidebar__link--active">
+            <i class="fa-solid fa-folder-tree"></i>
+            <span>Projects</span>
+          </a>
+          <a href="users.html" class="sidebar__link">
+            <i class="fa-solid fa-users"></i>
+            <span>Users</span>
+          </a>
+          <a href="messages.html" class="sidebar__link">
+            <i class="fa-solid fa-envelope-open-text"></i>
+            <span>Messages</span>
+          </a>
+          <a href="settings.html" class="sidebar__link">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Settings</span>
+          </a>
+
+          <p class="sidebar__section-label">System</p>
+          <a href="#" class="sidebar__link">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Analytics</span>
+          </a>
+          <a href="#" class="sidebar__link" data-logout>
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            <span>Logout</span>
+          </a>
+        </nav>
+
+        <div class="sidebar__footer">
+          <div class="sidebar__user">
+            <div class="avatar">
+              <span>A</span>
+            </div>
+            <div class="sidebar__user-info">
+              <span class="sidebar__user-name">Alex Admin</span>
+              <span class="sidebar__user-role">Super Admin</span>
+            </div>
+          </div>
+          <button class="btn-icon" data-logout title="Logout">
+            <i class="fa-solid fa-power-off"></i>
+          </button>
+        </div>
+      </aside>
+
+      <main class="layout__main">
+        <header class="topbar">
+          <div class="topbar__left">
+            <button class="menu-toggle" data-toggle-sidebar aria-label="Toggle navigation">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+            <div>
+              <div class="pill-label">
+                <span class="status-dot status-dot--active"></span>
+                Projects overview
+              </div>
+              <div class="topbar__page-title">Projects</div>
+              <div class="topbar__page-subtitle">
+                Manage all projects, categories and timelines from a single place.
+              </div>
+            </div>
+          </div>
+
+          <div class="topbar__search">
+            <input
+              type="search"
+              class="form-control"
+              placeholder="Search projects..."
+              aria-label="Search projects"
+            />
+          </div>
+
+          <div class="topbar__actions">
+            <button class="btn btn-ghost">
+              <i class="fa-regular fa-circle-question"></i>
+              <span>Help</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="content" aria-label="Projects content">
+          <header class="page-header">
+            <div class="page-header__title-block">
+              <h1 class="page-header__title">Project management</h1>
+              <p class="page-header__subtitle">
+                Table layout with add, edit and delete actions for each project.
+              </p>
+            </div>
+            <div class="page-header__actions">
+              <button class="btn btn-ghost">
+                <i class="fa-solid fa-arrow-rotate-right"></i>
+                <span>Refresh</span>
+              </button>
+              <button class="btn btn-primary" data-modal-open>
+                <i class="fa-solid fa-plus"></i>
+                <span>Add project</span>
+              </button>
+            </div>
+          </header>
+
+          <section class="page-section">
+            <div class="table-filters">
+              <div class="table-filters__left">
+                <span class="filter-tag">
+                  <strong>248</strong> projects
+                </span>
+                <span class="label">Table UI only · no backend</span>
+              </div>
+              <div class="table-filters__right">
+                <div class="pill-tab-group">
+                  <button class="pill-tab pill-tab--active">All</button>
+                  <button class="pill-tab">Live</button>
+                  <button class="pill-tab">Review</button>
+                  <button class="pill-tab">Archived</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-wrapper">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Project name</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th style="text-align: right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <div class="table__message-preview">Aurora Launch</div>
+                      <div class="table__row-meta">Product · Web platform</div>
+                    </td>
+                    <td>Product</td>
+                    <td>Mar 02, 2026</td>
+                    <td>
+                      <span class="badge badge-success">Live</span>
+                    </td>
+                    <td style="text-align: right">
+                      <button class="btn-icon" title="Edit project">
+                        <i class="fa-regular fa-pen-to-square"></i>
+                      </button>
+                      <button class="btn-icon" title="Delete project">
+                        <i class="fa-regular fa-trash-can"></i>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="table__message-preview">Atlas CRM</div>
+                      <div class="table__row-meta">Sales · Internal</div>
+                    </td>
+                    <td>Internal</td>
+                    <td>Feb 18, 2026</td>
+                    <td>
+                      <span class="badge badge-warning">In review</span>
+                    </td>
+                    <td style="text-align: right">
+                      <button class="btn-icon" title="Edit project">
+                        <i class="fa-regular fa-pen-to-square"></i>
+                      </button>
+                      <button class="btn-icon" title="Delete project">
+                        <i class="fa-regular fa-trash-can"></i>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="table__message-preview">Nebula Portal</div>
+                      <div class="table__row-meta">Customer · Self-service</div>
+                    </td>
+                    <td>Customer</td>
+                    <td>Jan 30, 2026</td>
+                    <td>
+                      <span class="badge badge-success">Live</span>
+                    </td>
+                    <td style="text-align: right">
+                      <button class="btn-icon" title="Edit project">
+                        <i class="fa-regular fa-pen-to-square"></i>
+                      </button>
+                      <button class="btn-icon" title="Delete project">
+                        <i class="fa-regular fa-trash-can"></i>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="table__message-preview">Pulse Analytics</div>
+                      <div class="table__row-meta">Analytics · Dashboards</div>
+                    </td>
+                    <td>Analytics</td>
+                    <td>Jan 15, 2026</td>
+                    <td>
+                      <span class="badge badge-warning">Planning</span>
+                    </td>
+                    <td style="text-align: right">
+                      <button class="btn-icon" title="Edit project">
+                        <i class="fa-regular fa-pen-to-square"></i>
+                      </button>
+                      <button class="btn-icon" title="Delete project">
+                        <i class="fa-regular fa-trash-can"></i>
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="pagination">
+                <span>Showing 4 of 248 projects</span>
+                <div class="pagination__controls">
+                  <button class="pagination__btn" aria-label="Previous page">
+                    <i class="fa-solid fa-chevron-left fa-xs"></i>
+                  </button>
+                  <button class="pagination__btn" aria-label="Next page">
+                    <i class="fa-solid fa-chevron-right fa-xs"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <div class="modal-backdrop" data-modal-backdrop>
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="add-project-title">
+        <header class="modal__header">
+          <div>
+            <h2 id="add-project-title" class="modal__title">Add project</h2>
+            <p class="modal__subtitle">
+              Modal popup form for adding a new project (UI only).
+            </p>
+          </div>
+          <button class="modal__close" data-modal-close aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </header>
+
+        <form>
+          <div class="form-group">
+            <label class="form-label" for="project-name">Project name</label>
+            <input
+              id="project-name"
+              type="text"
+              class="form-control"
+              placeholder="e.g. Horizon Mobile"
+              required
+            />
+          </div>
+
+          <div class="form-group-inline">
+            <div class="form-group">
+              <label class="form-label" for="project-category">Category</label>
+              <input
+                id="project-category"
+                type="text"
+                class="form-control"
+                placeholder="Product, Internal, Analytics..."
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="project-date">Date</label>
+              <input id="project-date" type="date" class="form-control" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="project-status">Status</label>
+            <input
+              id="project-status"
+              type="text"
+              class="form-control"
+              placeholder="Live, In review, Planning..."
+              required
+            />
+          </div>
+        </form>
+
+        <footer class="modal__footer">
+          <button class="btn btn-ghost" data-modal-close>Cancel</button>
+          <button class="btn btn-primary">
+            <i class="fa-solid fa-check"></i>
+            <span>Add project</span>
+          </button>
+        </footer>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+

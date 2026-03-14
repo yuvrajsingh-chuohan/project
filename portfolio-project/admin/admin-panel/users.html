@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Users · NovaBoard Admin</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page">
+    <div class="sidebar-backdrop" data-sidebar-backdrop></div>
+
+    <aside class="sidebar sidebar--mobile sidebar--mobile-hidden" data-sidebar>
+      <div class="sidebar__brand">
+        <div class="sidebar__logo">
+          <span>Ｎ</span>
+        </div>
+        <div class="sidebar__title">
+          <span class="sidebar__title-main">NovaBoard</span>
+          <span class="sidebar__title-sub">Admin Console</span>
+        </div>
+      </div>
+
+      <nav class="sidebar__nav" aria-label="Main navigation">
+        <p class="sidebar__section-label">Overview</p>
+        <a href="dashboard.html" class="sidebar__link">
+          <i class="fa-solid fa-gauge-high"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="projects.html" class="sidebar__link">
+          <i class="fa-solid fa-folder-tree"></i>
+          <span>Projects</span>
+        </a>
+        <a href="users.html" class="sidebar__link sidebar__link--active">
+          <i class="fa-solid fa-users"></i>
+          <span>Users</span>
+        </a>
+        <a href="messages.html" class="sidebar__link">
+          <i class="fa-solid fa-envelope-open-text"></i>
+          <span>Messages</span>
+        </a>
+        <a href="settings.html" class="sidebar__link">
+          <i class="fa-solid fa-sliders"></i>
+          <span>Settings</span>
+        </a>
+
+        <p class="sidebar__section-label">System</p>
+        <a href="#" class="sidebar__link">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Analytics</span>
+        </a>
+        <a href="#" class="sidebar__link" data-logout>
+          <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          <span>Logout</span>
+        </a>
+      </nav>
+
+      <div class="sidebar__footer">
+        <div class="sidebar__user">
+          <div class="avatar">
+            <span>A</span>
+          </div>
+          <div class="sidebar__user-info">
+            <span class="sidebar__user-name">Alex Admin</span>
+            <span class="sidebar__user-role">Super Admin</span>
+          </div>
+        </div>
+        <button class="btn-icon" data-logout title="Logout">
+          <i class="fa-solid fa-power-off"></i>
+        </button>
+      </div>
+    </aside>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Main navigation">
+        <div class="sidebar__brand">
+          <div class="sidebar__logo">
+            <span>Ｎ</span>
+          </div>
+          <div class="sidebar__title">
+            <span class="sidebar__title-main">NovaBoard</span>
+            <span class="sidebar__title-sub">Admin Console</span>
+          </div>
+        </div>
+
+        <nav class="sidebar__nav">
+          <p class="sidebar__section-label">Overview</p>
+          <a href="dashboard.html" class="sidebar__link">
+            <i class="fa-solid fa-gauge-high"></i>
+            <span>Dashboard</span>
+          </a>
+          <a href="projects.html" class="sidebar__link">
+            <i class="fa-solid fa-folder-tree"></i>
+            <span>Projects</span>
+          </a>
+          <a href="users.html" class="sidebar__link sidebar__link--active">
+            <i class="fa-solid fa-users"></i>
+            <span>Users</span>
+          </a>
+          <a href="messages.html" class="sidebar__link">
+            <i class="fa-solid fa-envelope-open-text"></i>
+            <span>Messages</span>
+          </a>
+          <a href="settings.html" class="sidebar__link">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Settings</span>
+          </a>
+
+          <p class="sidebar__section-label">System</p>
+          <a href="#" class="sidebar__link">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Analytics</span>
+          </a>
+          <a href="#" class="sidebar__link" data-logout>
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            <span>Logout</span>
+          </a>
+        </nav>
+
+        <div class="sidebar__footer">
+          <div class="sidebar__user">
+            <div class="avatar">
+              <span>A</span>
+            </div>
+            <div class="sidebar__user-info">
+              <span class="sidebar__user-name">Alex Admin</span>
+              <span class="sidebar__user-role">Super Admin</span>
+            </div>
+          </div>
+          <button class="btn-icon" data-logout title="Logout">
+            <i class="fa-solid fa-power-off"></i>
+          </button>
+        </div>
+      </aside>
+
+      <main class="layout__main">
+        <header class="topbar">
+          <div class="topbar__left">
+            <button class="menu-toggle" data-toggle-sidebar aria-label="Toggle navigation">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+            <div>
+              <div class="pill-label">
+                <span class="status-dot status-dot--active"></span>
+                Users directory
+              </div>
+              <div class="topbar__page-title">Users</div>
+              <div class="topbar__page-subtitle">
+                View and manage user accounts, roles and access levels.
+              </div>
+            </div>
+          </div>
+
+          <div class="topbar__search">
+            <input
+              type="search"
+              class="form-control"
+              placeholder="Search users..."
+              aria-label="Search users"
+            />
+          </div>
+
+          <div class="topbar__actions">
+            <button class="btn btn-ghost">
+              <i class="fa-regular fa-circle-question"></i>
+              <span>Help</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="content" aria-label="Users content">
+          <header class="page-header">
+            <div class="page-header__title-block">
+              <h1 class="page-header__title">User management</h1>
+              <p class="page-header__subtitle">
+                Users table with profile images, roles, and edit/delete actions.
+              </p>
+            </div>
+            <div class="page-header__actions">
+              <button class="btn btn-ghost">
+                <i class="fa-solid fa-user-plus"></i>
+                <span>Invite user</span>
+              </button>
+            </div>
+          </header>
+
+          <section class="page-section">
+            <div class="table-filters">
+              <div class="table-filters__left">
+                <span class="filter-tag">
+                  <strong>12,480</strong> total users
+                </span>
+                <span class="label">UI only · no backend</span>
+              </div>
+              <div class="table-filters__right">
+                <div class="pill-tab-group">
+                  <button class="pill-tab pill-tab--active">All</button>
+                  <button class="pill-tab">Admins</button>
+                  <button class="pill-tab">Members</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-wrapper">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>User</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Status</th>
+                    <th style="text-align: right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <div style="display: flex; align-items: center; gap: 0.9rem">
+                        <div class="avatar">
+                          <span>A</span>
+                        </div>
+                        <div>
+                          <div class="table__message-preview">Alex Johnson</div>
+                          <div class="table__row-meta">Joined · Jan 2024</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td>alex.johnson@example.com</td>
+                    <td>
+                      <span class="badge badge-success">Admin</span>
+                    </td>
+                    <td>
+                      <span class="chip">
+                        <span class="status-dot status-dot--active"></span>
+                        Active
+                      </span>
+                    </td>
+                    <td style="text-align: right">
+                      <button class="btn-icon" title="Edit user">
+                        <i class="fa-regular fa-pen-to-square"></i>
+                      </button>
+                      <button class="btn-icon" title="Delete user">
+                        <i class="fa-regular fa-trash-can"></i>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div style="display: flex; align-items: center; gap: 0.9rem">
+                        <div class="avatar">
+                          <span>M</span>
+                        </div>
+                        <div>
+                          <div class="table__message-preview">Maria Rossi</div>
+                          <div class="table__row-meta">Joined · Oct 2025</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td>maria.rossi@example.com</td>
+                    <td>
+                      <span class="badge badge-warning">Manager</span>
+                    </td>
+                    <td>
+                      <span class="chip">
+                        <span class="status-dot status-dot--active"></span>
+                        Active
+                      </span>
+                    </td>
+                    <td style="text-align: right">
+                      <button class="btn-icon" title="Edit user">
+                        <i class="fa-regular fa-pen-to-square"></i>
+                      </button>
+                      <button class="btn-icon" title="Delete user">
+                        <i class="fa-regular fa-trash-can"></i>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div style="display: flex; align-items: center; gap: 0.9rem">
+                        <div class="avatar">
+                          <span>J</span>
+                        </div>
+                        <div>
+                          <div class="table__message-preview">Jordan Lee</div>
+                          <div class="table__row-meta">Joined · Jun 2025</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td>jordan.lee@example.com</td>
+                    <td>
+                      <span class="badge badge-success">Admin</span>
+                    </td>
+                    <td>
+                      <span class="chip">
+                        <span class="status-dot status-dot--idle"></span>
+                        Idle
+                      </span>
+                    </td>
+                    <td style="text-align: right">
+                      <button class="btn-icon" title="Edit user">
+                        <i class="fa-regular fa-pen-to-square"></i>
+                      </button>
+                      <button class="btn-icon" title="Delete user">
+                        <i class="fa-regular fa-trash-can"></i>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div style="display: flex; align-items: center; gap: 0.9rem">
+                        <div class="avatar">
+                          <span>S</span>
+                        </div>
+                        <div>
+                          <div class="table__message-preview">Sofia Müller</div>
+                          <div class="table__row-meta">Joined · Dec 2024</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td>sofia.muller@example.com</td>
+                    <td>
+                      <span class="badge badge-success">Member</span>
+                    </td>
+                    <td>
+                      <span class="chip">
+                        <span class="status-dot status-dot--offline"></span>
+                        Suspended
+                      </span>
+                    </td>
+                    <td style="text-align: right">
+                      <button class="btn-icon" title="Edit user">
+                        <i class="fa-regular fa-pen-to-square"></i>
+                      </button>
+                      <button class="btn-icon" title="Delete user">
+                        <i class="fa-regular fa-trash-can"></i>
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="pagination">
+                <span>Showing 4 of 12,480 users</span>
+                <div class="pagination__controls">
+                  <button class="pagination__btn" aria-label="Previous page">
+                    <i class="fa-solid fa-chevron-left fa-xs"></i>
+                  </button>
+                  <button class="pagination__btn" aria-label="Next page">
+                    <i class="fa-solid fa-chevron-right fa-xs"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+

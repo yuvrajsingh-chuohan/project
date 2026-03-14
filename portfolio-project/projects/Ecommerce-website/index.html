@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopSphere - Demo Ecommerce</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Shop<span>Sphere</span></a>
+      <nav class="nav" id="nav">
+        <a href="#hero">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#featured">Featured</a>
+        <a href="#bestsellers">Bestsellers</a>
+        <a href="#collections">Collections</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#newsletter">Newsletter</a>
+        <a href="#footer">Contact</a>
+        
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="themeToggle" aria-label="Toggle theme">
+          <span class="icon-moon"></span>
+        </button>
+        <a href="cart.html" class="cart-indicator">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">New Season • New Styles</p>
+          <h1>Elevate your everyday style with curated essentials.</h1>
+          <p class="hero-subtitle">
+            Discover premium quality fashion at demo-store prices. Fully front-end demo with a smooth cart experience.
+          </p>
+          <div class="hero-actions">
+            <a href="#featured" class="btn primary">Shop Featured</a>
+            <a href="#bestsellers" class="btn ghost">View Bestsellers</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <h3>2K+</h3>
+              <p>Happy demo shoppers</p>
+            </div>
+            <div>
+              <h3>48h</h3>
+              <p>Lightning-fast imaginary delivery</p>
+            </div>
+            <div>
+              <h3>4.9★</h3>
+              <p>Based on 10K+ fake reviews</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card hero-card-main">
+            <div class="badge badge-pill">Today only</div>
+            <img src="https://images.pexels.com/photos/7671166/pexels-photo-7671166.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Fashion" />
+            <div class="hero-card-info">
+              <h3>Minimal Streetwear Pack</h3>
+              <p>3 items • Neutral palette</p>
+              <p class="price">$89.00</p>
+            </div>
+          </div>
+          <div class="hero-card hero-card-secondary">
+            <div class="badge">Trending</div>
+            <img src="https://images.pexels.com/photos/7671177/pexels-photo-7671177.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Accessories" />
+            <div class="hero-card-info">
+              <h3>Everyday Essentials</h3>
+              <p>Upgrade your daily fits</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Categories Section -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <h2>Shop by category</h2>
+          <p>Everything you need, curated into clean categories.</p>
+        </div>
+        <div class="grid categories-grid">
+          <article class="category-card">
+            <div class="category-bg category-bg-1"></div>
+            <div class="category-content">
+              <h3>Men</h3>
+              <p>Sharp fits and everyday basics.</p>
+              <button class="link-button" data-filter="men">Explore</button>
+            </div>
+          </article>
+          <article class="category-card">
+            <div class="category-bg category-bg-2"></div>
+            <div class="category-content">
+              <h3>Women</h3>
+              <p>Statement pieces and soft layers.</p>
+              <button class="link-button" data-filter="women">Explore</button>
+            </div>
+          </article>
+          <article class="category-card">
+            <div class="category-bg category-bg-3"></div>
+            <div class="category-content">
+              <h3>Accessories</h3>
+              <p>Bags, caps, and minimal jewelry.</p>
+              <button class="link-button" data-filter="accessories">Explore</button>
+            </div>
+          </article>
+          <article class="category-card">
+            <div class="category-bg category-bg-4"></div>
+            <div class="category-content">
+              <h3>Sneakers</h3>
+              <p>Clean silhouettes, all-day comfort.</p>
+              <button class="link-button" data-filter="sneakers">Explore</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Featured Products Section -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <h2>Featured drops</h2>
+            <p>Hand-picked pieces to start your demo cart.</p>
+          </div>
+          <div class="section-tabs">
+            <button class="tab-button active" data-tab="all">All</button>
+            <button class="tab-button" data-tab="men">Men</button>
+            <button class="tab-button" data-tab="women">Women</button>
+            <button class="tab-button" data-tab="accessories">Accessories</button>
+          </div>
+        </div>
+        <div class="grid products-grid" id="featuredGrid">
+          <!-- Products are rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Banner / Promo Section -->
+    <section class="section section-promo">
+      <div class="container promo-inner">
+        <div class="promo-content">
+          <h2>Build your capsule wardrobe.</h2>
+          <p>Save 30% on bundles of 3 or more items. Just for this demo.</p>
+          <ul class="promo-list">
+            <li>Free imaginary shipping over $100</li>
+            <li>No sign-up required to add to cart</li>
+            <li>Beautiful UI built with plain HTML, CSS and JS</li>
+          </ul>
+          <a href="#bestsellers" class="btn light">Shop bundles</a>
+        </div>
+        <div class="promo-grid">
+          <div class="promo-card">
+            <h3>Quality basics</h3>
+            <p>Heavyweight cotton tees in seasonal tones.</p>
+          </div>
+          <div class="promo-card">
+            <h3>Timeless outerwear</h3>
+            <p>Minimal jackets that work with everything.</p>
+          </div>
+          <div class="promo-card">
+            <h3>Everyday sneakers</h3>
+            <p>Comfort-first silhouettes for long days.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Bestsellers Section -->
+    <section class="section" id="bestsellers">
+      <div class="container">
+        <div class="section-header">
+          <h2>Bestsellers right now</h2>
+          <p>Tap the heart to favorite, or add directly to cart.</p>
+        </div>
+        <div class="grid products-grid" id="bestsellersGrid">
+          <!-- Products are rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Collections Section -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section-header">
+          <h2>Curated collections</h2>
+          <p>Pre-styled outfits so you don’t have to think.</p>
+        </div>
+        <div class="collections-grid">
+          <article class="collection-card">
+            <div class="collection-img collection-img-1"></div>
+            <div class="collection-info">
+              <h3>Monochrome Edit</h3>
+              <p>Black, white and grey pieces that always match.</p>
+              <span class="chip">8 items</span>
+            </div>
+          </article>
+          <article class="collection-card">
+            <div class="collection-img collection-img-2"></div>
+            <div class="collection-info">
+              <h3>Weekend Getaway</h3>
+              <p>Light layers, relaxed fits and easy sneakers.</p>
+              <span class="chip">6 items</span>
+            </div>
+          </article>
+          <article class="collection-card">
+            <div class="collection-img collection-img-3"></div>
+            <div class="collection-info">
+              <h3>Desk to Dinner</h3>
+              <p>Smart casual pieces that transition effortlessly.</p>
+              <span class="chip">7 items</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Testimonials Section -->
+    <section class="section section-alt" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2>People love this demo</h2>
+          <p>Feedback from other developers and designers.</p>
+        </div>
+        <div class="grid testimonials-grid">
+          <article class="testimonial-card">
+            <p>“Clean structure, easy to understand and extend. Perfect starting point for a real project.”</p>
+            <div class="testimonial-meta">
+              <span class="avatar">AK</span>
+              <div>
+                <h3>Akira</h3>
+                <p>Front-end Engineer</p>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p>“The layout feels premium while using only vanilla HTML, CSS and JS. Great for teaching.”</p>
+            <div class="testimonial-meta">
+              <span class="avatar">LM</span>
+              <div>
+                <h3>Lena</h3>
+                <p>UI Designer</p>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p>“Nice product grid and cart logic. Responsive behavior is smooth across breakpoints.”</p>
+            <div class="testimonial-meta">
+              <span class="avatar">RJ</span>
+              <div>
+                <h3>Ravi</h3>
+                <p>Full-stack Developer</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Newsletter Section -->
+    <section class="section" id="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>Stay in the loop</h2>
+          <p>Get UI inspiration and code snippets straight to your inbox. No spam, ever.</p>
+        </div>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('This is a demo newsletter form.');">
+          <input type="email" placeholder="Enter your email" required />
+          <button class="btn primary" type="submit">Notify me</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer Section -->
+  <footer class="footer" id="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="index.html" class="logo">Shop<span>Sphere</span></a>
+        <p class="footer-text">A demo ecommerce experience built with love and plain HTML, CSS and JavaScript.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Shop</h4>
+          <a href="#featured">Featured</a>
+          <a href="#bestsellers">Bestsellers</a>
+          <a href="#collections">Collections</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#newsletter">About this demo</a>
+          <a href="#footer">Contact</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#footer">Privacy</a>
+          <a href="#footer">Terms</a>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="year"></span> ShopSphere Demo. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

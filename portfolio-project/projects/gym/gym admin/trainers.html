@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gym Admin · Trainers</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container" data-layout="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="10" width="18" height="4" rx="2" fill="white" />
+            <rect x="6" y="5" width="3" height="14" rx="1.5" fill="white" />
+            <rect x="15" y="5" width="3" height="14" rx="1.5" fill="white" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="title">PulseFit Admin</div>
+          <div class="sub">Gym control panel</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="dashboard.html" data-page="dashboard.html">
+          <span class="icon">📊</span><span class="label">Dashboard</span>
+        </a>
+        <a href="members.html" data-page="members.html">
+          <span class="icon">👥</span><span class="label">Members</span>
+        </a>
+        <a href="trainers.html" data-page="trainers.html">
+          <span class="icon">🏋️</span><span class="label">Trainers</span>
+        </a>
+        <a href="plans.html" data-page="plans.html">
+          <span class="icon">📝</span><span class="label">Plans</span>
+        </a>
+        <a href="messages.html" data-page="messages.html">
+          <span class="icon">💬</span><span class="label">Messages</span>
+        </a>
+        <a href="payments.html" data-page="payments.html">
+          <span class="icon">💳</span><span class="label">Payments</span>
+        </a>
+        <a href="settings.html" data-page="settings.html">
+          <span class="icon">⚙️</span><span class="label">Settings</span>
+        </a>
+        <div class="spacer"></div>
+        <div class="logout">
+          <a href="#" data-action="logout">
+            <span class="icon">⏏</span><span class="label">Logout</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="btn-icon" type="button" data-action="toggle-sidebar" aria-label="Toggle navigation">☰</button>
+        <div class="search">
+          <span class="muted">⌕</span>
+          <input id="trainersSearch" type="search" placeholder="Search trainers by name, specialty…" />
+        </div>
+        <div class="topbar-right">
+          <div class="pill">
+            <span>🔔</span>
+            <span data-bind="notif-count">0</span>
+          </div>
+          <div class="pill">
+            <span class="avatar"></span>
+            <span>
+              <strong data-bind="profile-name">Admin</strong><br />
+              <span class="muted" style="font-size:.8rem" data-bind="profile-role">Owner</span>
+            </span>
+          </div>
+        </div>
+      </header>
+      <div class="content">
+        <div class="page-head">
+          <div>
+            <h1>Trainers</h1>
+            <div class="meta">Maintain your team of trainers and their specialties.</div>
+          </div>
+          <div class="controls">
+            <select id="trainersStatus" class="input" style="min-width:150px">
+              <option value="All">All statuses</option>
+              <option value="Active">Active</option>
+              <option value="On Leave">On leave</option>
+            </select>
+            <button class="btn btn-primary" type="button" data-action="open-add-trainer">Add trainer</button>
+          </div>
+        </div>
+
+        <section class="card">
+          <div class="card-body">
+            <div class="row" style="justify-content:space-between;margin-bottom:8px">
+              <span class="badge info" id="trainersCount">0 shown</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Trainer</th>
+                    <th>Phone</th>
+                    <th>Email</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="trainersTbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal" data-modal="trainer" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <div id="trainerModalTitle" class="modal-title">Add Trainer</div>
+          <div class="card-sub">Mock form — changes are stored only in this browser.</div>
+        </div>
+        <button class="btn-icon" type="button" data-action="close-modal" data-close="trainer">✕</button>
+      </div>
+      <form id="trainerForm">
+        <div class="modal-body">
+          <div class="form-grid">
+            <div class="field">
+              <label for="trainerId">Trainer ID</label>
+              <input id="trainerId" class="input" type="text" required />
+            </div>
+            <div class="field">
+              <label for="trainerName">Full name</label>
+              <input id="trainerName" class="input" type="text" required />
+            </div>
+            <div class="field">
+              <label for="trainerSpecialty">Specialty</label>
+              <select id="trainerSpecialty" class="input">
+                <option value="Strength">Strength</option>
+                <option value="HIIT">HIIT</option>
+                <option value="Mobility">Mobility</option>
+                <option value="Cardio">Cardio</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="trainerPhone">Phone</label>
+              <input id="trainerPhone" class="input" type="text" required />
+            </div>
+            <div class="field">
+              <label for="trainerEmail">Email</label>
+              <input id="trainerEmail" class="input" type="email" required />
+            </div>
+            <div class="field">
+              <label for="trainerStatus">Status</label>
+              <select id="trainerStatus" class="input">
+                <option value="Active">Active</option>
+                <option value="On Leave">On leave</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-ghost" type="button" data-action="close-modal" data-close="trainer">Cancel</button>
+          <button class="btn btn-primary" type="submit">Save trainer</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

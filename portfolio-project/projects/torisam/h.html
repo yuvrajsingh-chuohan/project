@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WanderWorld Travel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="h.css">
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="nav">
+            <div class="nav-logo">
+                <div class="nav-logo-icon">W</div>
+                <div>WanderWorld</div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact">admin</a></li>
+            </ul>
+            <button class="nav-cta" onclick="location.href='#contact'">Plan your trip</button>
+            <!-- No JS nav-toggle, purely decorative for mobile look -->
+            <div class="nav-toggle" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <div class="hero-badge-dot">
+                        <div class="hero-badge-inner">✈</div>
+                    </div>
+                    <span class="hero-badge-text">Tailor‑made journeys since 2010</span>
+                </div>
+                <h1 class="hero-title">
+                    Discover the world with<br>
+                    <span>effortless, curated travel.</span>
+                </h1>
+                <p class="hero-text">
+                    From hidden coastal gems to iconic skylines, WanderWorld crafts journeys that balance adventure,
+                    comfort, and culture. Let our experts handle every detail so you can focus on the moments.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn-primary" onclick="location.href='#destinations'">Explore destinations</button>
+                    <button class="btn-outline" onclick="location.href='#about'">
+                        <span class="btn-outline-icon">◎</span>
+                        Why travelers trust us
+                    </button>
+                </div>
+                <div class="hero-meta">
+                    <div>
+                        <strong>20k+ trips</strong>
+                        Memories created across 45+ countries.
+                    </div>
+                    <div>
+                        <strong>4.9 / 5 rating</strong>
+                        Trusted by modern explorers worldwide.
+                    </div>
+                </div>
+            </div>
+            <div class="hero-media" aria-hidden="true">
+                <div class="hero-main-img">
+                    <img src="https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Scenic travel destination with ocean and cliffs">
+                </div>
+                <div class="hero-tag">
+                    <div class="hero-tag-pill">New</div>
+                    Flexible, carbon‑smart itineraries
+                </div>
+                <div class="hero-floating-card">
+                    <div class="hero-floating-avatar">🌍</div>
+                    <div class="hero-floating-text">
+                        <strong>Live trip support</strong>
+                        24/7 team on hand while you explore.
+                    </div>
+                    <div class="hero-floating-note">
+                        Instant help in your time zone, via chat, email, or phone.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section id="destinations">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-kicker">Popular Destinations</div>
+                <h2 class="section-title">Places our travelers love</h2>
+                <p class="section-subtitle">
+                    Handpicked cities and escapes designed around scenic views, rich culture,
+                    and experiences that feel truly local.
+                </p>
+            </div>
+            <div class="destinations-grid">
+                <article class="destination-card">
+                    <div class="destination-img-wrapper">
+                        <img src="https://images.pexels.com/photos/161956/eiffel-tower-paris-france-tower-161956.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Paris, France">
+                        <div class="destination-tag">
+                            <span class="destination-tag-dot"></span>
+                            City escapes · 5–7 days
+                        </div>
+                    </div>
+                    <div class="destination-body">
+                        <h3 class="destination-title">
+                            Paris, France
+                            <span>From $980</span>
+                        </h3>
+                        <p class="destination-text">
+                            Savor café culture, world‑class art, and candlelit river cruises beneath the sparkling Eiffel Tower.
+                        </p>
+                        <div class="destination-meta">
+                            <div>
+                                <strong>Best for</strong><br>
+                                Culture, food, romance
+                            </div>
+                            <div>
+                                <strong>Season</strong><br>
+                                Apr – Oct
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="destination-img-wrapper">
+                        <img src="https://images.pexels.com/photos/2403205/pexels-photo-2403205.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Bali, Indonesia">
+                        <div class="destination-tag">
+                            <span class="destination-tag-dot"></span>
+                            Tropical · 7–10 days
+                        </div>
+                    </div>
+                    <div class="destination-body">
+                        <h3 class="destination-title">
+                            Bali, Indonesia
+                            <span>From $1,180</span>
+                        </h3>
+                        <p class="destination-text">
+                            Wake up to emerald rice terraces, ocean sunsets, and spa days between waterfall hikes and temple visits.
+                        </p>
+                        <div class="destination-meta">
+                            <div>
+                                <strong>Best for</strong><br>
+                                Wellness, nature
+                            </div>
+                            <div>
+                                <strong>Season</strong><br>
+                                May – Sep
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="destination-img-wrapper">
+                        <img src="https://images.pexels.com/photos/1162251/pexels-photo-1162251.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Santorini, Greece">
+                        <div class="destination-tag">
+                            <span class="destination-tag-dot"></span>
+                            Island · 4–6 days
+                        </div>
+                    </div>
+                    <div class="destination-body">
+                        <h3 class="destination-title">
+                            Santorini, Greece
+                            <span>From $1,050</span>
+                        </h3>
+                        <p class="destination-text">
+                            Whitewashed cliffs, blue domes, and sunset dinners over the Aegean—designed for pure, easygoing bliss.
+                        </p>
+                        <div class="destination-meta">
+                            <div>
+                                <strong>Best for</strong><br>
+                                Couples, photography
+                            </div>
+                            <div>
+                                <strong>Season</strong><br>
+                                May – Sep
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="destination-img-wrapper">
+                        <img src="https://images.pexels.com/photos/672532/pexels-photo-672532.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Kyoto, Japan">
+                        <div class="destination-tag">
+                            <span class="destination-tag-dot"></span>
+                            Culture · 6–9 days
+                        </div>
+                    </div>
+                    <div class="destination-body">
+                        <h3 class="destination-title">
+                            Kyoto, Japan
+                            <span>From $1,350</span>
+                        </h3>
+                        <p class="destination-text">
+                            Step into lantern‑lit streets, bamboo forests, and serene temples, guided by local experts and hosts.
+                        </p>
+                        <div class="destination-meta">
+                            <div>
+                                <strong>Best for</strong><br>
+                                Culture, food
+                            </div>
+                            <div>
+                                <strong>Season</strong><br>
+                                Mar – May
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="destination-img-wrapper">
+                        <img src="https://images.pexels.com/photos/338504/pexels-photo-338504.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Cape Town, South Africa">
+                        <div class="destination-tag">
+                            <span class="destination-tag-dot"></span>
+                            Adventure · 7–10 days
+                        </div>
+                    </div>
+                    <div class="destination-body">
+                        <h3 class="destination-title">
+                            Cape Town, South Africa
+                            <span>From $1,290</span>
+                        </h3>
+                        <p class="destination-text">
+                            Hike Table Mountain, trace coastal drives, and add a tailor‑made safari to complete your escape.
+                        </p>
+                        <div class="destination-meta">
+                            <div>
+                                <strong>Best for</strong><br>
+                                Adventure, scenery
+                            </div>
+                            <div>
+                                <strong>Season</strong><br>
+                                Nov – Mar
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="destination-img-wrapper">
+                        <img src="https://images.pexels.com/photos/378570/pexels-photo-378570.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="New York City, USA">
+                        <div class="destination-tag">
+                            <span class="destination-tag-dot"></span>
+                            Urban · 3–5 days
+                        </div>
+                    </div>
+                    <div class="destination-body">
+                        <h3 class="destination-title">
+                            New York City, USA
+                            <span>From $890</span>
+                        </h3>
+                        <p class="destination-text">
+                            Rooftop views, Broadway nights, and neighborhood food tours that show you the city like a local.
+                        </p>
+                        <div class="destination-meta">
+                            <div>
+                                <strong>Best for</strong><br>
+                                City life, food
+                            </div>
+                            <div>
+                                <strong>Season</strong><br>
+                                Year‑round
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-kicker">Services</div>
+                <h2 class="section-title">Everything you need, end‑to‑end</h2>
+                <p class="section-subtitle">
+                    We combine smart tools, global partners, and a human team that knows travel inside out—to keep your journey smooth from first idea to landing back home.
+                </p>
+            </div>
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">✈</div>
+                    <h3 class="service-title">Flight Booking</h3>
+                    <p class="service-text">
+                        Flexible fares, smart layovers, and route options that prioritize comfort, time, and value.
+                    </p>
+                    <span class="service-chip">Global network</span>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3 class="service-title">Hotel Booking</h3>
+                    <p class="service-text">
+                        From boutique stays to luxury resorts, we match you with places that feel like you.
+                    </p>
+                    <span class="service-chip">Best‑rate access</span>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🧳</div>
+                    <h3 class="service-title">Tour Packages</h3>
+                    <p class="service-text">
+                        Curated city breaks, beach getaways, and multi‑country journeys tailored to your pace.
+                    </p>
+                    <span class="service-chip">Custom itineraries</span>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">📍</div>
+                    <h3 class="service-title">Travel Guide</h3>
+                    <p class="service-text">
+                        Local experts and digital guides with up‑to‑date tips, shortcuts, and neighborhood gems.
+                    </p>
+                    <span class="service-chip">Local insight</span>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🛂</div>
+                    <h3 class="service-title">Visa Assistance</h3>
+                    <p class="service-text">
+                        Clear documentation checklists, appointment support, and timeline guidance for stress‑free approvals.
+                    </p>
+                    <span class="service-chip">Paperwork made easy</span>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🚐</div>
+                    <h3 class="service-title">Transport Service</h3>
+                    <p class="service-text">
+                        Private drivers, airport transfers, and rail passes arranged in advance, so you simply show up.
+                    </p>
+                    <span class="service-chip">Seamless moves</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <div class="about-inner">
+                <div class="about-content">
+                    <div class="about-content-kicker">About WanderWorld</div>
+                    <h2 class="about-title">Thoughtfully designed journeys for modern travelers.</h2>
+                    <p class="about-text">
+                        WanderWorld began as a small studio crafting bespoke trips for friends and family. Today, our team of travel
+                        designers, local hosts, and on‑trip concierges help thousands of people explore the world with confidence and ease.
+                    </p>
+                    <p class="about-text">
+                        We obsess over the details—from airport transfers to restaurant reservations—so your trip flows naturally.
+                        Whether you're traveling solo, with a partner, or bringing the whole family, we build experiences that feel personal, safe, and inspiring.
+                    </p>
+                    <ul class="about-list">
+                        <li>
+                            <span>✓</span>
+                            45+ countries with trusted on‑ground partners
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Flexible, reschedulable itineraries where possible
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Sustainability‑minded routes and stays
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Dedicated travel specialist from first call to return
+                        </li>
+                    </ul>
+                    <div class="about-meta">
+                        <div>
+                            <strong>14+ years</strong>
+                            Crafting tailor‑made trips worldwide.
+                        </div>
+                        <div>
+                            <strong>97% of travelers</strong>
+                            Would recommend us to a friend.
+                        </div>
+                    </div>
+                </div>
+                <div class="about-media" aria-hidden="true">
+                    <div class="about-main">
+                        <img src="https://images.pexels.com/photos/3468857/pexels-photo-3468857.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Traveler overlooking mountains">
+                    </div>
+                    <div class="about-badge">
+                        <strong>Trusted by explorers</strong>
+                        <span>From first‑timers to frequent flyers.</span>
+                    </div>
+                    <div class="about-floating">
+                        <div class="about-floating-pill">★</div>
+                        Over <span class="text-accent">5,000 five‑star</span> reviews and counting.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-kicker">Gallery</div>
+                <h2 class="section-title">Snapshots from recent journeys</h2>
+                <p class="section-subtitle">
+                    A glimpse of the views, streets, and moments our travelers have discovered with WanderWorld itineraries.
+                </p>
+            </div>
+            <div class="gallery-grid">
+                <figure class="gallery-item">
+                    <img src="https://images.pexels.com/photos/2692529/pexels-photo-2692529.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Mountain lake">
+                    <figcaption class="gallery-overlay">Alpine sunrise over crystal‑clear lakes.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Desert dunes">
+                    <figcaption class="gallery-overlay">Golden dunes at dusk in the Sahara.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://images.pexels.com/photos/248797/pexels-photo-248797.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Tropical beach">
+                    <figcaption class="gallery-overlay">Palm‑lined shores and warm, turquoise seas.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://images.pexels.com/photos/325185/pexels-photo-325185.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Historic city street">
+                    <figcaption class="gallery-overlay">Cobbled streets where history meets café culture.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://images.pexels.com/photos/316080/pexels-photo-316080.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Northern lights">
+                    <figcaption class="gallery-overlay">Aurora nights in the quiet Arctic.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://images.pexels.com/photos/3278215/pexels-photo-3278215.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="City skyline at night">
+                    <figcaption class="gallery-overlay">Skylines glowing long after sunset.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container contact-inner">
+            <div class="section-header">
+                <div class="section-kicker">Contact</div>
+                <h2 class="section-title">Ready to plan your next escape?</h2>
+                <p class="section-subtitle">
+                    Share a few details and one of our travel designers will reach out with ideas, dates, and pricing tailored to you.
+                </p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Full Name</label>
+                            <input class="form-input" type="text" id="name" name="name" placeholder="Alex Traveler" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email</label>
+                            <input class="form-input" type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="message">Trip idea or questions</label>
+                        <textarea class="form-textarea" id="message" name="message" placeholder="Tell us where you’d like to go, ideal dates, and who you’re traveling with..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%; margin-top: 6px;">
+                        Send inquiry
+                    </button>
+                    <p class="contact-note">
+                        We typically respond within one business day. No spam, ever.
+                    </p>
+                </form>
+                <aside class="contact-aside">
+                    <div class="contact-quote">
+                        “We landed, checked in, and everything—from drivers to dinner reservations—was already taken care of.
+                        It felt like having a personal travel team in my pocket.”
+                        <span>— Maya R., Bali & Kyoto itinerary</span>
+                    </div>
+                    <div class="contact-meta-card">
+                        <strong>Prefer to talk first?</strong>
+                        <small>Schedule a free 20‑minute discovery call to explore options, budgets, and timing.</small>
+                        <br><br>
+                        <strong>Email</strong>
+                        hello@wanderworld.travel
+                        <br>
+                        <strong>Hours</strong>
+                        Mon – Fri · 9:00 – 18:00 (your local time)
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div>© <span id="year">2026</span> WanderWorld Travel. All rights reserved.</div>
+            <div class="footer-social">
+                <span>Follow us</span>
+                <a href="#" aria-label="Instagram">IG</a>
+                <a href="#" aria-label="Facebook">Fb</a>
+                <a href="#" aria-label="Twitter / X">X</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
